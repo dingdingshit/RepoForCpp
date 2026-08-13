@@ -1,0 +1,2 @@
+D:\mingw\mingw64\bin\ar.exe qc libdesign_pattern_lib.a CMakeFiles/design_pattern_lib.dir/src/add.cpp.obj
+D:\mingw\mingw64\bin\ranlib.exe libdesign_pattern_lib.a
