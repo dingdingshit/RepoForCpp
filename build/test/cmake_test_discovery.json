@@ -1,0 +1,27 @@
+{
+  "tests": 3,
+  "name": "AllTests",
+  "testsuites": [
+    {
+      "name": "AddTest",
+      "tests": 3,
+      "testsuite": [
+        {
+          "name": "Positive",
+          "file": "D:\\C++\\DesignPatterns\\test\\test_add.cpp",
+          "line": 4
+        },
+        {
+          "name": "Negative",
+          "file": "D:\\C++\\DesignPatterns\\test\\test_add.cpp",
+          "line": 8
+        },
+        {
+          "name": "Zero",
+          "file": "D:\\C++\\DesignPatterns\\test\\test_add.cpp",
+          "line": 12
+        }
+      ]
+    }
+  ]
+}

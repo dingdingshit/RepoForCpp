@@ -1,0 +1,12 @@
+{
+	"InstallScripts" : 
+	[
+		"D:/C++/DesignPatterns/build/cmake_install.cmake",
+		"D:/C++/DesignPatterns/build/third_party/googletest/cmake_install.cmake",
+		"D:/C++/DesignPatterns/build/third_party/googletest/googlemock/cmake_install.cmake",
+		"D:/C++/DesignPatterns/build/third_party/googletest/googletest/cmake_install.cmake",
+		"D:/C++/DesignPatterns/build/design_pattern/cmake_install.cmake",
+		"D:/C++/DesignPatterns/build/test/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

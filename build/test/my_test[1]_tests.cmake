@@ -1,0 +1,7 @@
+add_test([=[AddTest.Positive]=]  [==[D:/C++/DesignPatterns/build/test/my_test.exe]==] [==[--gtest_filter=AddTest.Positive]==] --gtest_also_run_disabled_tests)
+set_tests_properties([=[AddTest.Positive]=]  PROPERTIES DEF_SOURCE_LINE [==[D:\C++\DesignPatterns\test\test_add.cpp:4]==] WORKING_DIRECTORY [==[D:/C++/DesignPatterns/build/test]==] SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==])
+add_test([=[AddTest.Negative]=]  [==[D:/C++/DesignPatterns/build/test/my_test.exe]==] [==[--gtest_filter=AddTest.Negative]==] --gtest_also_run_disabled_tests)
+set_tests_properties([=[AddTest.Negative]=]  PROPERTIES DEF_SOURCE_LINE [==[D:\C++\DesignPatterns\test\test_add.cpp:8]==] WORKING_DIRECTORY [==[D:/C++/DesignPatterns/build/test]==] SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==])
+add_test([=[AddTest.Zero]=]  [==[D:/C++/DesignPatterns/build/test/my_test.exe]==] [==[--gtest_filter=AddTest.Zero]==] --gtest_also_run_disabled_tests)
+set_tests_properties([=[AddTest.Zero]=]  PROPERTIES DEF_SOURCE_LINE [==[D:\C++\DesignPatterns\test\test_add.cpp:12]==] WORKING_DIRECTORY [==[D:/C++/DesignPatterns/build/test]==] SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==])
+set(  my_test_TESTS AddTest.Positive AddTest.Negative AddTest.Zero)

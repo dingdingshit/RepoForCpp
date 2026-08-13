@@ -1,0 +1,80 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "CMake: Configure",
+            "type": "shell",
+            "command": "cmake",
+            "args": [
+                "-G", "MinGW Makefiles",
+                "-DCMAKE_BUILD_TYPE=Debug",
+                "-S", "${workspaceFolder}",
+                "-B", "${workspaceFolder}/build"
+            ],
+            "problemMatcher": [],
+            "group": "build",
+            "detail": "Configure CMake project"
+        },
+        {
+            "label": "CMake: Build",
+            "type": "shell",
+            "command": "cmake",
+            "args": [
+                "--build",
+                "${workspaceFolder}/build"
+            ],
+            "problemMatcher": ["$gcc"],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "detail": "Build project"
+        },
+        {
+            "label": "CMake: Clean",
+            "type": "shell",
+            "command": "cmake",
+            "args": [
+                "--build",
+                "${workspaceFolder}/build",
+                "--clean-first"
+            ],
+            "problemMatcher": [],
+            "detail": "Clean build directory"
+        },
+        {
+            "label": "Run Tests",
+            "type": "shell",
+            "command": "ctest",
+            "args": [
+                "--output-on-failure",
+                "-C", "Debug"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}/build"
+            },
+            "problemMatcher": [],
+            "detail": "Run all CMake tests"
+        },
+        {
+            "label": "Rebuild All",
+            "dependsOn": [
+                "CMake: Clean",
+                "CMake: Build"
+            ],
+            "problemMatcher": [],
+            "detail": "Clean and rebuild from scratch"
+        },
+        {
+            "label": "Reset & Rebuild",
+            "type": "shell",
+            "command": "powershell",
+            "args": [
+                "-Command",
+                "Remove-Item -Recurse -Force '${workspaceFolder}/build/CMakeFiles', '${workspaceFolder}/build/CMakeCache.txt' -ErrorAction SilentlyContinue; cmake -G 'MinGW Makefiles' -DCMAKE_BUILD_TYPE=Debug -S '${workspaceFolder}' -B '${workspaceFolder}/build'; cmake --build '${workspaceFolder}/build'"
+            ],
+            "problemMatcher": ["$gcc"],
+            "detail": "Reset cache and rebuild (fixes compiler path issues)"
+        }
+    ]
+}
