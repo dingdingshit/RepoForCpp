@@ -1,0 +1,3 @@
+D:\tools\Cmake\bin\cmake.exe -E rm -f CMakeFiles\test_stl.dir/objects.a
+D:\mingw\mingw64\bin\ar.exe qc CMakeFiles\test_stl.dir/objects.a @CMakeFiles\test_stl.dir\objects1.rsp
+D:\mingw\mingw64\bin\c++.exe -g -Wl,--whole-archive CMakeFiles\test_stl.dir/objects.a -Wl,--no-whole-archive -o test_stl.exe -Wl,--out-implib,libtest_stl.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\test_stl.dir\linkLibs.rsp

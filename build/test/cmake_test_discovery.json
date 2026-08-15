@@ -1,25 +1,221 @@
 {
-  "tests": 3,
+  "tests": 35,
   "name": "AllTests",
   "testsuites": [
     {
-      "name": "AddTest",
-      "tests": 3,
+      "name": "SequenceTest",
+      "tests": 6,
       "testsuite": [
         {
-          "name": "Positive",
-          "file": "D:\\C++\\DesignPatterns\\test\\test_add.cpp",
-          "line": 4
+          "name": "FilterEven",
+          "file": "D:\\C++\\DesignPatterns\\RepoForCpp\\test\\test_stl.cpp",
+          "line": 26
         },
         {
-          "name": "Negative",
-          "file": "D:\\C++\\DesignPatterns\\test\\test_add.cpp",
-          "line": 8
+          "name": "DedupKeepOrder",
+          "file": "D:\\C++\\DesignPatterns\\RepoForCpp\\test\\test_stl.cpp",
+          "line": 34
         },
         {
-          "name": "Zero",
-          "file": "D:\\C++\\DesignPatterns\\test\\test_add.cpp",
-          "line": 12
+          "name": "ReverseListInplace",
+          "file": "D:\\C++\\DesignPatterns\\RepoForCpp\\test\\test_stl.cpp",
+          "line": 40
+        },
+        {
+          "name": "MergeSorted",
+          "file": "D:\\C++\\DesignPatterns\\RepoForCpp\\test\\test_stl.cpp",
+          "line": 46
+        },
+        {
+          "name": "SlidingWindowMax",
+          "file": "D:\\C++\\DesignPatterns\\RepoForCpp\\test\\test_stl.cpp",
+          "line": 52
+        },
+        {
+          "name": "EraseAllValue",
+          "file": "D:\\C++\\DesignPatterns\\RepoForCpp\\test\\test_stl.cpp",
+          "line": 61
+        }
+      ]
+    },
+    {
+      "name": "AssociativeTest",
+      "tests": 5,
+      "testsuite": [
+        {
+          "name": "CountFrequency",
+          "file": "D:\\C++\\DesignPatterns\\RepoForCpp\\test\\test_stl.cpp",
+          "line": 69
+        },
+        {
+          "name": "SetIntersection",
+          "file": "D:\\C++\\DesignPatterns\\RepoForCpp\\test\\test_stl.cpp",
+          "line": 74
+        },
+        {
+          "name": "SortMapByValue",
+          "file": "D:\\C++\\DesignPatterns\\RepoForCpp\\test\\test_stl.cpp",
+          "line": 80
+        },
+        {
+          "name": "MultimapFindAll",
+          "file": "D:\\C++\\DesignPatterns\\RepoForCpp\\test\\test_stl.cpp",
+          "line": 86
+        },
+        {
+          "name": "CountChars",
+          "file": "D:\\C++\\DesignPatterns\\RepoForCpp\\test\\test_stl.cpp",
+          "line": 92
+        }
+      ]
+    },
+    {
+      "name": "UnorderedTest",
+      "tests": 4,
+      "testsuite": [
+        {
+          "name": "TwoSum",
+          "file": "D:\\C++\\DesignPatterns\\RepoForCpp\\test\\test_stl.cpp",
+          "line": 98
+        },
+        {
+          "name": "ContainsDuplicate",
+          "file": "D:\\C++\\DesignPatterns\\RepoForCpp\\test\\test_stl.cpp",
+          "line": 104
+        },
+        {
+          "name": "FirstUniqueChar",
+          "file": "D:\\C++\\DesignPatterns\\RepoForCpp\\test\\test_stl.cpp",
+          "line": 109
+        },
+        {
+          "name": "IntersectionUnsorted",
+          "file": "D:\\C++\\DesignPatterns\\RepoForCpp\\test\\test_stl.cpp",
+          "line": 114
+        }
+      ]
+    },
+    {
+      "name": "AdaptorsTest",
+      "tests": 4,
+      "testsuite": [
+        {
+          "name": "IsValidBrackets",
+          "file": "D:\\C++\\DesignPatterns\\RepoForCpp\\test\\test_stl.cpp",
+          "line": 121
+        },
+        {
+          "name": "EvalRpn",
+          "file": "D:\\C++\\DesignPatterns\\RepoForCpp\\test\\test_stl.cpp",
+          "line": 130
+        },
+        {
+          "name": "TopKLargest",
+          "file": "D:\\C++\\DesignPatterns\\RepoForCpp\\test\\test_stl.cpp",
+          "line": 137
+        },
+        {
+          "name": "TopKFrequent",
+          "file": "D:\\C++\\DesignPatterns\\RepoForCpp\\test\\test_stl.cpp",
+          "line": 144
+        }
+      ]
+    },
+    {
+      "name": "AlgorithmsTest",
+      "tests": 7,
+      "testsuite": [
+        {
+          "name": "SumAll",
+          "file": "D:\\C++\\DesignPatterns\\RepoForCpp\\test\\test_stl.cpp",
+          "line": 151
+        },
+        {
+          "name": "SquareAll",
+          "file": "D:\\C++\\DesignPatterns\\RepoForCpp\\test\\test_stl.cpp",
+          "line": 156
+        },
+        {
+          "name": "CountGreaterThan",
+          "file": "D:\\C++\\DesignPatterns\\RepoForCpp\\test\\test_stl.cpp",
+          "line": 160
+        },
+        {
+          "name": "FindFirstIndex",
+          "file": "D:\\C++\\DesignPatterns\\RepoForCpp\\test\\test_stl.cpp",
+          "line": 164
+        },
+        {
+          "name": "SortByAbs",
+          "file": "D:\\C++\\DesignPatterns\\RepoForCpp\\test\\test_stl.cpp",
+          "line": 169
+        },
+        {
+          "name": "PartitionEvenFirst",
+          "file": "D:\\C++\\DesignPatterns\\RepoForCpp\\test\\test_stl.cpp",
+          "line": 175
+        },
+        {
+          "name": "LowerBoundIndex",
+          "file": "D:\\C++\\DesignPatterns\\RepoForCpp\\test\\test_stl.cpp",
+          "line": 181
+        }
+      ]
+    },
+    {
+      "name": "StringTest",
+      "tests": 5,
+      "testsuite": [
+        {
+          "name": "ReverseString",
+          "file": "D:\\C++\\DesignPatterns\\RepoForCpp\\test\\test_stl.cpp",
+          "line": 189
+        },
+        {
+          "name": "IsPalindrome",
+          "file": "D:\\C++\\DesignPatterns\\RepoForCpp\\test\\test_stl.cpp",
+          "line": 195
+        },
+        {
+          "name": "SplitWords",
+          "file": "D:\\C++\\DesignPatterns\\RepoForCpp\\test\\test_stl.cpp",
+          "line": 201
+        },
+        {
+          "name": "Trim",
+          "file": "D:\\C++\\DesignPatterns\\RepoForCpp\\test\\test_stl.cpp",
+          "line": 208
+        },
+        {
+          "name": "LongestCommonPrefix",
+          "file": "D:\\C++\\DesignPatterns\\RepoForCpp\\test\\test_stl.cpp",
+          "line": 214
+        }
+      ]
+    },
+    {
+      "name": "SmartPtrsTest",
+      "tests": 4,
+      "testsuite": [
+        {
+          "name": "MakeUniqueInt",
+          "file": "D:\\C++\\DesignPatterns\\RepoForCpp\\test\\test_stl.cpp",
+          "line": 221
+        },
+        {
+          "name": "AccessUniqueArray",
+          "file": "D:\\C++\\DesignPatterns\\RepoForCpp\\test\\test_stl.cpp",
+          "line": 227
+        },
+        {
+          "name": "GetUseCount",
+          "file": "D:\\C++\\DesignPatterns\\RepoForCpp\\test\\test_stl.cpp",
+          "line": 235
+        },
+        {
+          "name": "WeakPtrExpired",
+          "file": "D:\\C++\\DesignPatterns\\RepoForCpp\\test\\test_stl.cpp",
+          "line": 247
         }
       ]
     }

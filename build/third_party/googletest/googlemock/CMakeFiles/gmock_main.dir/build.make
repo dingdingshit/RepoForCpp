@@ -52,10 +52,10 @@ RM = D:\tools\Cmake\bin\cmake.exe -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = D:\C++\DesignPatterns
+CMAKE_SOURCE_DIR = D:\C++\DesignPatterns\RepoForCpp
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = D:\C++\DesignPatterns\build
+CMAKE_BINARY_DIR = D:\C++\DesignPatterns\RepoForCpp\build
 
 # Include any dependencies generated for this target.
 include third_party/googletest/googlemock/CMakeFiles/gmock_main.dir/depend.make
@@ -73,18 +73,18 @@ third_party/googletest/googlemock/CMakeFiles/gmock_main.dir/codegen:
 
 third_party/googletest/googlemock/CMakeFiles/gmock_main.dir/src/gmock_main.cc.obj: third_party/googletest/googlemock/CMakeFiles/gmock_main.dir/flags.make
 third_party/googletest/googlemock/CMakeFiles/gmock_main.dir/src/gmock_main.cc.obj: third_party/googletest/googlemock/CMakeFiles/gmock_main.dir/includes_CXX.rsp
-third_party/googletest/googlemock/CMakeFiles/gmock_main.dir/src/gmock_main.cc.obj: D:/C++/DesignPatterns/third_party/googletest/googlemock/src/gmock_main.cc
+third_party/googletest/googlemock/CMakeFiles/gmock_main.dir/src/gmock_main.cc.obj: D:/C++/DesignPatterns/RepoForCpp/third_party/googletest/googlemock/src/gmock_main.cc
 third_party/googletest/googlemock/CMakeFiles/gmock_main.dir/src/gmock_main.cc.obj: third_party/googletest/googlemock/CMakeFiles/gmock_main.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\C++\DesignPatterns\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object third_party/googletest/googlemock/CMakeFiles/gmock_main.dir/src/gmock_main.cc.obj"
-	cd /d D:\C++\DesignPatterns\build\third_party\googletest\googlemock && D:\mingw\mingw64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT third_party/googletest/googlemock/CMakeFiles/gmock_main.dir/src/gmock_main.cc.obj -MF CMakeFiles\gmock_main.dir\src\gmock_main.cc.obj.d -o CMakeFiles\gmock_main.dir\src\gmock_main.cc.obj -c D:\C++\DesignPatterns\third_party\googletest\googlemock\src\gmock_main.cc
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\C++\DesignPatterns\RepoForCpp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object third_party/googletest/googlemock/CMakeFiles/gmock_main.dir/src/gmock_main.cc.obj"
+	cd /d D:\C++\DesignPatterns\RepoForCpp\build\third_party\googletest\googlemock && D:\mingw\mingw64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT third_party/googletest/googlemock/CMakeFiles/gmock_main.dir/src/gmock_main.cc.obj -MF CMakeFiles\gmock_main.dir\src\gmock_main.cc.obj.d -o CMakeFiles\gmock_main.dir\src\gmock_main.cc.obj -c D:\C++\DesignPatterns\RepoForCpp\third_party\googletest\googlemock\src\gmock_main.cc
 
 third_party/googletest/googlemock/CMakeFiles/gmock_main.dir/src/gmock_main.cc.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/gmock_main.dir/src/gmock_main.cc.i"
-	cd /d D:\C++\DesignPatterns\build\third_party\googletest\googlemock && D:\mingw\mingw64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E D:\C++\DesignPatterns\third_party\googletest\googlemock\src\gmock_main.cc > CMakeFiles\gmock_main.dir\src\gmock_main.cc.i
+	cd /d D:\C++\DesignPatterns\RepoForCpp\build\third_party\googletest\googlemock && D:\mingw\mingw64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E D:\C++\DesignPatterns\RepoForCpp\third_party\googletest\googlemock\src\gmock_main.cc > CMakeFiles\gmock_main.dir\src\gmock_main.cc.i
 
 third_party/googletest/googlemock/CMakeFiles/gmock_main.dir/src/gmock_main.cc.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/gmock_main.dir/src/gmock_main.cc.s"
-	cd /d D:\C++\DesignPatterns\build\third_party\googletest\googlemock && D:\mingw\mingw64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S D:\C++\DesignPatterns\third_party\googletest\googlemock\src\gmock_main.cc -o CMakeFiles\gmock_main.dir\src\gmock_main.cc.s
+	cd /d D:\C++\DesignPatterns\RepoForCpp\build\third_party\googletest\googlemock && D:\mingw\mingw64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S D:\C++\DesignPatterns\RepoForCpp\third_party\googletest\googlemock\src\gmock_main.cc -o CMakeFiles\gmock_main.dir\src\gmock_main.cc.s
 
 # Object files for target gmock_main
 gmock_main_OBJECTS = \
@@ -96,19 +96,19 @@ gmock_main_EXTERNAL_OBJECTS =
 lib/libgmock_main.a: third_party/googletest/googlemock/CMakeFiles/gmock_main.dir/src/gmock_main.cc.obj
 lib/libgmock_main.a: third_party/googletest/googlemock/CMakeFiles/gmock_main.dir/build.make
 lib/libgmock_main.a: third_party/googletest/googlemock/CMakeFiles/gmock_main.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=D:\C++\DesignPatterns\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking CXX static library ..\..\..\lib\libgmock_main.a"
-	cd /d D:\C++\DesignPatterns\build\third_party\googletest\googlemock && $(CMAKE_COMMAND) -P CMakeFiles\gmock_main.dir\cmake_clean_target.cmake
-	cd /d D:\C++\DesignPatterns\build\third_party\googletest\googlemock && $(CMAKE_COMMAND) -E cmake_link_script CMakeFiles\gmock_main.dir\link.txt --verbose=$(VERBOSE)
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=D:\C++\DesignPatterns\RepoForCpp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking CXX static library ..\..\..\lib\libgmock_main.a"
+	cd /d D:\C++\DesignPatterns\RepoForCpp\build\third_party\googletest\googlemock && $(CMAKE_COMMAND) -P CMakeFiles\gmock_main.dir\cmake_clean_target.cmake
+	cd /d D:\C++\DesignPatterns\RepoForCpp\build\third_party\googletest\googlemock && $(CMAKE_COMMAND) -E cmake_link_script CMakeFiles\gmock_main.dir\link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
 third_party/googletest/googlemock/CMakeFiles/gmock_main.dir/build: lib/libgmock_main.a
 .PHONY : third_party/googletest/googlemock/CMakeFiles/gmock_main.dir/build
 
 third_party/googletest/googlemock/CMakeFiles/gmock_main.dir/clean:
-	cd /d D:\C++\DesignPatterns\build\third_party\googletest\googlemock && $(CMAKE_COMMAND) -P CMakeFiles\gmock_main.dir\cmake_clean.cmake
+	cd /d D:\C++\DesignPatterns\RepoForCpp\build\third_party\googletest\googlemock && $(CMAKE_COMMAND) -P CMakeFiles\gmock_main.dir\cmake_clean.cmake
 .PHONY : third_party/googletest/googlemock/CMakeFiles/gmock_main.dir/clean
 
 third_party/googletest/googlemock/CMakeFiles/gmock_main.dir/depend:
-	$(CMAKE_COMMAND) -E cmake_depends "MinGW Makefiles" D:\C++\DesignPatterns D:\C++\DesignPatterns\third_party\googletest\googlemock D:\C++\DesignPatterns\build D:\C++\DesignPatterns\build\third_party\googletest\googlemock D:\C++\DesignPatterns\build\third_party\googletest\googlemock\CMakeFiles\gmock_main.dir\DependInfo.cmake "--color=$(COLOR)" gmock_main
+	$(CMAKE_COMMAND) -E cmake_depends "MinGW Makefiles" D:\C++\DesignPatterns\RepoForCpp D:\C++\DesignPatterns\RepoForCpp\third_party\googletest\googlemock D:\C++\DesignPatterns\RepoForCpp\build D:\C++\DesignPatterns\RepoForCpp\build\third_party\googletest\googlemock D:\C++\DesignPatterns\RepoForCpp\build\third_party\googletest\googlemock\CMakeFiles\gmock_main.dir\DependInfo.cmake "--color=$(COLOR)" gmock_main
 .PHONY : third_party/googletest/googlemock/CMakeFiles/gmock_main.dir/depend
 

@@ -1,1 +1,1 @@
--ID:/C++/DesignPatterns/design_pattern/include -isystem D:/C++/DesignPatterns/third_party/googletest/googletest/include -isystem D:/C++/DesignPatterns/third_party/googletest/googletest
+-ID:/C++/DesignPatterns/RepoForCpp/design_pattern/include -isystem D:/C++/DesignPatterns/RepoForCpp/third_party/googletest/googletest/include -isystem D:/C++/DesignPatterns/RepoForCpp/third_party/googletest/googletest

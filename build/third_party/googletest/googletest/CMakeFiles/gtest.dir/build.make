@@ -52,10 +52,10 @@ RM = D:\tools\Cmake\bin\cmake.exe -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = D:\C++\DesignPatterns
+CMAKE_SOURCE_DIR = D:\C++\DesignPatterns\RepoForCpp
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = D:\C++\DesignPatterns\build
+CMAKE_BINARY_DIR = D:\C++\DesignPatterns\RepoForCpp\build
 
 # Include any dependencies generated for this target.
 include third_party/googletest/googletest/CMakeFiles/gtest.dir/depend.make
@@ -73,18 +73,18 @@ third_party/googletest/googletest/CMakeFiles/gtest.dir/codegen:
 
 third_party/googletest/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.obj: third_party/googletest/googletest/CMakeFiles/gtest.dir/flags.make
 third_party/googletest/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.obj: third_party/googletest/googletest/CMakeFiles/gtest.dir/includes_CXX.rsp
-third_party/googletest/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.obj: D:/C++/DesignPatterns/third_party/googletest/googletest/src/gtest-all.cc
+third_party/googletest/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.obj: D:/C++/DesignPatterns/RepoForCpp/third_party/googletest/googletest/src/gtest-all.cc
 third_party/googletest/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.obj: third_party/googletest/googletest/CMakeFiles/gtest.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\C++\DesignPatterns\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object third_party/googletest/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.obj"
-	cd /d D:\C++\DesignPatterns\build\third_party\googletest\googletest && D:\mingw\mingw64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT third_party/googletest/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.obj -MF CMakeFiles\gtest.dir\src\gtest-all.cc.obj.d -o CMakeFiles\gtest.dir\src\gtest-all.cc.obj -c D:\C++\DesignPatterns\third_party\googletest\googletest\src\gtest-all.cc
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\C++\DesignPatterns\RepoForCpp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object third_party/googletest/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.obj"
+	cd /d D:\C++\DesignPatterns\RepoForCpp\build\third_party\googletest\googletest && D:\mingw\mingw64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT third_party/googletest/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.obj -MF CMakeFiles\gtest.dir\src\gtest-all.cc.obj.d -o CMakeFiles\gtest.dir\src\gtest-all.cc.obj -c D:\C++\DesignPatterns\RepoForCpp\third_party\googletest\googletest\src\gtest-all.cc
 
 third_party/googletest/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/gtest.dir/src/gtest-all.cc.i"
-	cd /d D:\C++\DesignPatterns\build\third_party\googletest\googletest && D:\mingw\mingw64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E D:\C++\DesignPatterns\third_party\googletest\googletest\src\gtest-all.cc > CMakeFiles\gtest.dir\src\gtest-all.cc.i
+	cd /d D:\C++\DesignPatterns\RepoForCpp\build\third_party\googletest\googletest && D:\mingw\mingw64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E D:\C++\DesignPatterns\RepoForCpp\third_party\googletest\googletest\src\gtest-all.cc > CMakeFiles\gtest.dir\src\gtest-all.cc.i
 
 third_party/googletest/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/gtest.dir/src/gtest-all.cc.s"
-	cd /d D:\C++\DesignPatterns\build\third_party\googletest\googletest && D:\mingw\mingw64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S D:\C++\DesignPatterns\third_party\googletest\googletest\src\gtest-all.cc -o CMakeFiles\gtest.dir\src\gtest-all.cc.s
+	cd /d D:\C++\DesignPatterns\RepoForCpp\build\third_party\googletest\googletest && D:\mingw\mingw64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S D:\C++\DesignPatterns\RepoForCpp\third_party\googletest\googletest\src\gtest-all.cc -o CMakeFiles\gtest.dir\src\gtest-all.cc.s
 
 # Object files for target gtest
 gtest_OBJECTS = \
@@ -96,19 +96,19 @@ gtest_EXTERNAL_OBJECTS =
 lib/libgtest.a: third_party/googletest/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.obj
 lib/libgtest.a: third_party/googletest/googletest/CMakeFiles/gtest.dir/build.make
 lib/libgtest.a: third_party/googletest/googletest/CMakeFiles/gtest.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=D:\C++\DesignPatterns\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking CXX static library ..\..\..\lib\libgtest.a"
-	cd /d D:\C++\DesignPatterns\build\third_party\googletest\googletest && $(CMAKE_COMMAND) -P CMakeFiles\gtest.dir\cmake_clean_target.cmake
-	cd /d D:\C++\DesignPatterns\build\third_party\googletest\googletest && $(CMAKE_COMMAND) -E cmake_link_script CMakeFiles\gtest.dir\link.txt --verbose=$(VERBOSE)
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=D:\C++\DesignPatterns\RepoForCpp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking CXX static library ..\..\..\lib\libgtest.a"
+	cd /d D:\C++\DesignPatterns\RepoForCpp\build\third_party\googletest\googletest && $(CMAKE_COMMAND) -P CMakeFiles\gtest.dir\cmake_clean_target.cmake
+	cd /d D:\C++\DesignPatterns\RepoForCpp\build\third_party\googletest\googletest && $(CMAKE_COMMAND) -E cmake_link_script CMakeFiles\gtest.dir\link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
 third_party/googletest/googletest/CMakeFiles/gtest.dir/build: lib/libgtest.a
 .PHONY : third_party/googletest/googletest/CMakeFiles/gtest.dir/build
 
 third_party/googletest/googletest/CMakeFiles/gtest.dir/clean:
-	cd /d D:\C++\DesignPatterns\build\third_party\googletest\googletest && $(CMAKE_COMMAND) -P CMakeFiles\gtest.dir\cmake_clean.cmake
+	cd /d D:\C++\DesignPatterns\RepoForCpp\build\third_party\googletest\googletest && $(CMAKE_COMMAND) -P CMakeFiles\gtest.dir\cmake_clean.cmake
 .PHONY : third_party/googletest/googletest/CMakeFiles/gtest.dir/clean
 
 third_party/googletest/googletest/CMakeFiles/gtest.dir/depend:
-	$(CMAKE_COMMAND) -E cmake_depends "MinGW Makefiles" D:\C++\DesignPatterns D:\C++\DesignPatterns\third_party\googletest\googletest D:\C++\DesignPatterns\build D:\C++\DesignPatterns\build\third_party\googletest\googletest D:\C++\DesignPatterns\build\third_party\googletest\googletest\CMakeFiles\gtest.dir\DependInfo.cmake "--color=$(COLOR)" gtest
+	$(CMAKE_COMMAND) -E cmake_depends "MinGW Makefiles" D:\C++\DesignPatterns\RepoForCpp D:\C++\DesignPatterns\RepoForCpp\third_party\googletest\googletest D:\C++\DesignPatterns\RepoForCpp\build D:\C++\DesignPatterns\RepoForCpp\build\third_party\googletest\googletest D:\C++\DesignPatterns\RepoForCpp\build\third_party\googletest\googletest\CMakeFiles\gtest.dir\DependInfo.cmake "--color=$(COLOR)" gtest
 .PHONY : third_party/googletest/googletest/CMakeFiles/gtest.dir/depend
 

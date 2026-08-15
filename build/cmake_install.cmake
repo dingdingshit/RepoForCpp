@@ -1,4 +1,4 @@
-# Install script for directory: D:/C++/DesignPatterns
+# Install script for directory: D:/C++/DesignPatterns/RepoForCpp
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
@@ -39,23 +39,28 @@ endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("D:/C++/DesignPatterns/build/third_party/googletest/cmake_install.cmake")
+  include("D:/C++/DesignPatterns/RepoForCpp/build/third_party/googletest/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("D:/C++/DesignPatterns/build/design_pattern/cmake_install.cmake")
+  include("D:/C++/DesignPatterns/RepoForCpp/build/design_pattern/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("D:/C++/DesignPatterns/build/test/cmake_install.cmake")
+  include("D:/C++/DesignPatterns/RepoForCpp/build/stl_practice/cmake_install.cmake")
+endif()
+
+if(NOT CMAKE_INSTALL_LOCAL_ONLY)
+  # Include the install script for the subdirectory.
+  include("D:/C++/DesignPatterns/RepoForCpp/build/test/cmake_install.cmake")
 endif()
 
 string(REPLACE ";" "\n" CMAKE_INSTALL_MANIFEST_CONTENT
        "${CMAKE_INSTALL_MANIFEST_FILES}")
 if(CMAKE_INSTALL_LOCAL_ONLY)
-  file(WRITE "D:/C++/DesignPatterns/build/install_local_manifest.txt"
+  file(WRITE "D:/C++/DesignPatterns/RepoForCpp/build/install_local_manifest.txt"
      "${CMAKE_INSTALL_MANIFEST_CONTENT}")
 endif()
 if(CMAKE_INSTALL_COMPONENT)
@@ -71,6 +76,6 @@ else()
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
-  file(WRITE "D:/C++/DesignPatterns/build/${CMAKE_INSTALL_MANIFEST}"
+  file(WRITE "D:/C++/DesignPatterns/RepoForCpp/build/${CMAKE_INSTALL_MANIFEST}"
      "${CMAKE_INSTALL_MANIFEST_CONTENT}")
 endif()

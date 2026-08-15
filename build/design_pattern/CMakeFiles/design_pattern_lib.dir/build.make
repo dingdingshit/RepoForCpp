@@ -52,10 +52,10 @@ RM = D:\tools\Cmake\bin\cmake.exe -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = D:\C++\DesignPatterns
+CMAKE_SOURCE_DIR = D:\C++\DesignPatterns\RepoForCpp
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = D:\C++\DesignPatterns\build
+CMAKE_BINARY_DIR = D:\C++\DesignPatterns\RepoForCpp\build
 
 # Include any dependencies generated for this target.
 include design_pattern/CMakeFiles/design_pattern_lib.dir/depend.make
@@ -73,18 +73,18 @@ design_pattern/CMakeFiles/design_pattern_lib.dir/codegen:
 
 design_pattern/CMakeFiles/design_pattern_lib.dir/src/add.cpp.obj: design_pattern/CMakeFiles/design_pattern_lib.dir/flags.make
 design_pattern/CMakeFiles/design_pattern_lib.dir/src/add.cpp.obj: design_pattern/CMakeFiles/design_pattern_lib.dir/includes_CXX.rsp
-design_pattern/CMakeFiles/design_pattern_lib.dir/src/add.cpp.obj: D:/C++/DesignPatterns/design_pattern/src/add.cpp
+design_pattern/CMakeFiles/design_pattern_lib.dir/src/add.cpp.obj: D:/C++/DesignPatterns/RepoForCpp/design_pattern/src/add.cpp
 design_pattern/CMakeFiles/design_pattern_lib.dir/src/add.cpp.obj: design_pattern/CMakeFiles/design_pattern_lib.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\C++\DesignPatterns\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object design_pattern/CMakeFiles/design_pattern_lib.dir/src/add.cpp.obj"
-	cd /d D:\C++\DesignPatterns\build\design_pattern && D:\mingw\mingw64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT design_pattern/CMakeFiles/design_pattern_lib.dir/src/add.cpp.obj -MF CMakeFiles\design_pattern_lib.dir\src\add.cpp.obj.d -o CMakeFiles\design_pattern_lib.dir\src\add.cpp.obj -c D:\C++\DesignPatterns\design_pattern\src\add.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\C++\DesignPatterns\RepoForCpp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object design_pattern/CMakeFiles/design_pattern_lib.dir/src/add.cpp.obj"
+	cd /d D:\C++\DesignPatterns\RepoForCpp\build\design_pattern && D:\mingw\mingw64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT design_pattern/CMakeFiles/design_pattern_lib.dir/src/add.cpp.obj -MF CMakeFiles\design_pattern_lib.dir\src\add.cpp.obj.d -o CMakeFiles\design_pattern_lib.dir\src\add.cpp.obj -c D:\C++\DesignPatterns\RepoForCpp\design_pattern\src\add.cpp
 
 design_pattern/CMakeFiles/design_pattern_lib.dir/src/add.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/design_pattern_lib.dir/src/add.cpp.i"
-	cd /d D:\C++\DesignPatterns\build\design_pattern && D:\mingw\mingw64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E D:\C++\DesignPatterns\design_pattern\src\add.cpp > CMakeFiles\design_pattern_lib.dir\src\add.cpp.i
+	cd /d D:\C++\DesignPatterns\RepoForCpp\build\design_pattern && D:\mingw\mingw64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E D:\C++\DesignPatterns\RepoForCpp\design_pattern\src\add.cpp > CMakeFiles\design_pattern_lib.dir\src\add.cpp.i
 
 design_pattern/CMakeFiles/design_pattern_lib.dir/src/add.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/design_pattern_lib.dir/src/add.cpp.s"
-	cd /d D:\C++\DesignPatterns\build\design_pattern && D:\mingw\mingw64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S D:\C++\DesignPatterns\design_pattern\src\add.cpp -o CMakeFiles\design_pattern_lib.dir\src\add.cpp.s
+	cd /d D:\C++\DesignPatterns\RepoForCpp\build\design_pattern && D:\mingw\mingw64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S D:\C++\DesignPatterns\RepoForCpp\design_pattern\src\add.cpp -o CMakeFiles\design_pattern_lib.dir\src\add.cpp.s
 
 # Object files for target design_pattern_lib
 design_pattern_lib_OBJECTS = \
@@ -96,19 +96,19 @@ design_pattern_lib_EXTERNAL_OBJECTS =
 design_pattern/libdesign_pattern_lib.a: design_pattern/CMakeFiles/design_pattern_lib.dir/src/add.cpp.obj
 design_pattern/libdesign_pattern_lib.a: design_pattern/CMakeFiles/design_pattern_lib.dir/build.make
 design_pattern/libdesign_pattern_lib.a: design_pattern/CMakeFiles/design_pattern_lib.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=D:\C++\DesignPatterns\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking CXX static library libdesign_pattern_lib.a"
-	cd /d D:\C++\DesignPatterns\build\design_pattern && $(CMAKE_COMMAND) -P CMakeFiles\design_pattern_lib.dir\cmake_clean_target.cmake
-	cd /d D:\C++\DesignPatterns\build\design_pattern && $(CMAKE_COMMAND) -E cmake_link_script CMakeFiles\design_pattern_lib.dir\link.txt --verbose=$(VERBOSE)
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=D:\C++\DesignPatterns\RepoForCpp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking CXX static library libdesign_pattern_lib.a"
+	cd /d D:\C++\DesignPatterns\RepoForCpp\build\design_pattern && $(CMAKE_COMMAND) -P CMakeFiles\design_pattern_lib.dir\cmake_clean_target.cmake
+	cd /d D:\C++\DesignPatterns\RepoForCpp\build\design_pattern && $(CMAKE_COMMAND) -E cmake_link_script CMakeFiles\design_pattern_lib.dir\link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
 design_pattern/CMakeFiles/design_pattern_lib.dir/build: design_pattern/libdesign_pattern_lib.a
 .PHONY : design_pattern/CMakeFiles/design_pattern_lib.dir/build
 
 design_pattern/CMakeFiles/design_pattern_lib.dir/clean:
-	cd /d D:\C++\DesignPatterns\build\design_pattern && $(CMAKE_COMMAND) -P CMakeFiles\design_pattern_lib.dir\cmake_clean.cmake
+	cd /d D:\C++\DesignPatterns\RepoForCpp\build\design_pattern && $(CMAKE_COMMAND) -P CMakeFiles\design_pattern_lib.dir\cmake_clean.cmake
 .PHONY : design_pattern/CMakeFiles/design_pattern_lib.dir/clean
 
 design_pattern/CMakeFiles/design_pattern_lib.dir/depend:
-	$(CMAKE_COMMAND) -E cmake_depends "MinGW Makefiles" D:\C++\DesignPatterns D:\C++\DesignPatterns\design_pattern D:\C++\DesignPatterns\build D:\C++\DesignPatterns\build\design_pattern D:\C++\DesignPatterns\build\design_pattern\CMakeFiles\design_pattern_lib.dir\DependInfo.cmake "--color=$(COLOR)" design_pattern_lib
+	$(CMAKE_COMMAND) -E cmake_depends "MinGW Makefiles" D:\C++\DesignPatterns\RepoForCpp D:\C++\DesignPatterns\RepoForCpp\design_pattern D:\C++\DesignPatterns\RepoForCpp\build D:\C++\DesignPatterns\RepoForCpp\build\design_pattern D:\C++\DesignPatterns\RepoForCpp\build\design_pattern\CMakeFiles\design_pattern_lib.dir\DependInfo.cmake "--color=$(COLOR)" design_pattern_lib
 .PHONY : design_pattern/CMakeFiles/design_pattern_lib.dir/depend
 

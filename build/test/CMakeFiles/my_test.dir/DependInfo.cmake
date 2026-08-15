@@ -8,7 +8,7 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
-  "D:/C++/DesignPatterns/test/test_add.cpp" "test/CMakeFiles/my_test.dir/test_add.cpp.obj" "gcc" "test/CMakeFiles/my_test.dir/test_add.cpp.obj.d"
+  "D:/C++/DesignPatterns/RepoForCpp/test/test_add.cpp" "test/CMakeFiles/my_test.dir/test_add.cpp.obj" "gcc" "test/CMakeFiles/my_test.dir/test_add.cpp.obj.d"
   )
 
 # Targets to which this target links which contain Fortran sources.

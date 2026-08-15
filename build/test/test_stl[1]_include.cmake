@@ -1,0 +1,5 @@
+if(EXISTS "D:/C++/DesignPatterns/RepoForCpp/build/test/test_stl[1]_tests.cmake")
+  include("D:/C++/DesignPatterns/RepoForCpp/build/test/test_stl[1]_tests.cmake")
+else()
+  add_test(test_stl_NOT_BUILT test_stl_NOT_BUILT)
+endif()

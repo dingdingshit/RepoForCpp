@@ -1,4 +1,4 @@
-# Install script for directory: D:/C++/DesignPatterns/design_pattern
+# Install script for directory: D:/C++/DesignPatterns/RepoForCpp/design_pattern
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
@@ -40,6 +40,6 @@ endif()
 string(REPLACE ";" "\n" CMAKE_INSTALL_MANIFEST_CONTENT
        "${CMAKE_INSTALL_MANIFEST_FILES}")
 if(CMAKE_INSTALL_LOCAL_ONLY)
-  file(WRITE "D:/C++/DesignPatterns/build/design_pattern/install_local_manifest.txt"
+  file(WRITE "D:/C++/DesignPatterns/RepoForCpp/build/design_pattern/install_local_manifest.txt"
      "${CMAKE_INSTALL_MANIFEST_CONTENT}")
 endif()

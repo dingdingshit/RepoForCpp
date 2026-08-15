@@ -56,10 +56,10 @@ RM = D:\tools\Cmake\bin\cmake.exe -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = D:\C++\DesignPatterns
+CMAKE_SOURCE_DIR = D:\C++\DesignPatterns\RepoForCpp
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = D:\C++\DesignPatterns\build
+CMAKE_BINARY_DIR = D:\C++\DesignPatterns\RepoForCpp\build
 
 #=============================================================================
 # Targets provided globally by CMake.
@@ -141,9 +141,9 @@ install/strip/fast: preinstall/fast
 
 # The main all target
 all: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start D:\C++\DesignPatterns\build\CMakeFiles D:\C++\DesignPatterns\build\\CMakeFiles\progress.marks
+	$(CMAKE_COMMAND) -E cmake_progress_start D:\C++\DesignPatterns\RepoForCpp\build\CMakeFiles D:\C++\DesignPatterns\RepoForCpp\build\\CMakeFiles\progress.marks
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 all
-	$(CMAKE_COMMAND) -E cmake_progress_start D:\C++\DesignPatterns\build\CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start D:\C++\DesignPatterns\RepoForCpp\build\CMakeFiles 0
 .PHONY : all
 
 # The main clean target
@@ -236,6 +236,19 @@ design_pattern_lib/fast:
 .PHONY : design_pattern_lib/fast
 
 #=============================================================================
+# Target rules for targets named stl_practice
+
+# Build rule for target.
+stl_practice: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 stl_practice
+.PHONY : stl_practice
+
+# fast build rule for target.
+stl_practice/fast:
+	$(MAKE) $(MAKESILENT) -f stl_practice\CMakeFiles\stl_practice.dir\build.make stl_practice/CMakeFiles/stl_practice.dir/build
+.PHONY : stl_practice/fast
+
+#=============================================================================
 # Target rules for targets named my_test
 
 # Build rule for target.
@@ -247,6 +260,19 @@ my_test: cmake_check_build_system
 my_test/fast:
 	$(MAKE) $(MAKESILENT) -f test\CMakeFiles\my_test.dir\build.make test/CMakeFiles/my_test.dir/build
 .PHONY : my_test/fast
+
+#=============================================================================
+# Target rules for targets named test_stl
+
+# Build rule for target.
+test_stl: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 test_stl
+.PHONY : test_stl
+
+# fast build rule for target.
+test_stl/fast:
+	$(MAKE) $(MAKESILENT) -f test\CMakeFiles\test_stl.dir\build.make test/CMakeFiles/test_stl.dir/build
+.PHONY : test_stl/fast
 
 # Help Target
 help:
@@ -267,6 +293,8 @@ help:
 	@echo ... gtest
 	@echo ... gtest_main
 	@echo ... my_test
+	@echo ... stl_practice
+	@echo ... test_stl
 .PHONY : help
 
 

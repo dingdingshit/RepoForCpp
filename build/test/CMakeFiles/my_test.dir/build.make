@@ -52,10 +52,10 @@ RM = D:\tools\Cmake\bin\cmake.exe -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = D:\C++\DesignPatterns
+CMAKE_SOURCE_DIR = D:\C++\DesignPatterns\RepoForCpp
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = D:\C++\DesignPatterns\build
+CMAKE_BINARY_DIR = D:\C++\DesignPatterns\RepoForCpp\build
 
 # Include any dependencies generated for this target.
 include test/CMakeFiles/my_test.dir/depend.make
@@ -73,18 +73,18 @@ test/CMakeFiles/my_test.dir/codegen:
 
 test/CMakeFiles/my_test.dir/test_add.cpp.obj: test/CMakeFiles/my_test.dir/flags.make
 test/CMakeFiles/my_test.dir/test_add.cpp.obj: test/CMakeFiles/my_test.dir/includes_CXX.rsp
-test/CMakeFiles/my_test.dir/test_add.cpp.obj: D:/C++/DesignPatterns/test/test_add.cpp
+test/CMakeFiles/my_test.dir/test_add.cpp.obj: D:/C++/DesignPatterns/RepoForCpp/test/test_add.cpp
 test/CMakeFiles/my_test.dir/test_add.cpp.obj: test/CMakeFiles/my_test.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\C++\DesignPatterns\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object test/CMakeFiles/my_test.dir/test_add.cpp.obj"
-	cd /d D:\C++\DesignPatterns\build\test && D:\mingw\mingw64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT test/CMakeFiles/my_test.dir/test_add.cpp.obj -MF CMakeFiles\my_test.dir\test_add.cpp.obj.d -o CMakeFiles\my_test.dir\test_add.cpp.obj -c D:\C++\DesignPatterns\test\test_add.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\C++\DesignPatterns\RepoForCpp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object test/CMakeFiles/my_test.dir/test_add.cpp.obj"
+	cd /d D:\C++\DesignPatterns\RepoForCpp\build\test && D:\mingw\mingw64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT test/CMakeFiles/my_test.dir/test_add.cpp.obj -MF CMakeFiles\my_test.dir\test_add.cpp.obj.d -o CMakeFiles\my_test.dir\test_add.cpp.obj -c D:\C++\DesignPatterns\RepoForCpp\test\test_add.cpp
 
 test/CMakeFiles/my_test.dir/test_add.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/my_test.dir/test_add.cpp.i"
-	cd /d D:\C++\DesignPatterns\build\test && D:\mingw\mingw64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E D:\C++\DesignPatterns\test\test_add.cpp > CMakeFiles\my_test.dir\test_add.cpp.i
+	cd /d D:\C++\DesignPatterns\RepoForCpp\build\test && D:\mingw\mingw64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E D:\C++\DesignPatterns\RepoForCpp\test\test_add.cpp > CMakeFiles\my_test.dir\test_add.cpp.i
 
 test/CMakeFiles/my_test.dir/test_add.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/my_test.dir/test_add.cpp.s"
-	cd /d D:\C++\DesignPatterns\build\test && D:\mingw\mingw64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S D:\C++\DesignPatterns\test\test_add.cpp -o CMakeFiles\my_test.dir\test_add.cpp.s
+	cd /d D:\C++\DesignPatterns\RepoForCpp\build\test && D:\mingw\mingw64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S D:\C++\DesignPatterns\RepoForCpp\test\test_add.cpp -o CMakeFiles\my_test.dir\test_add.cpp.s
 
 # Object files for target my_test
 my_test_OBJECTS = \
@@ -102,19 +102,19 @@ test/my_test.exe: lib/libgtest.a
 test/my_test.exe: test/CMakeFiles/my_test.dir/linkLibs.rsp
 test/my_test.exe: test/CMakeFiles/my_test.dir/objects1.rsp
 test/my_test.exe: test/CMakeFiles/my_test.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=D:\C++\DesignPatterns\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking CXX executable my_test.exe"
-	cd /d D:\C++\DesignPatterns\build\test && $(CMAKE_COMMAND) -E cmake_link_script CMakeFiles\my_test.dir\link.txt --verbose=$(VERBOSE)
-	cd /d D:\C++\DesignPatterns\build\test && D:\tools\Cmake\bin\cmake.exe -D TEST_TARGET=my_test -D TEST_EXECUTABLE=D:/C++/DesignPatterns/build/test/my_test.exe -D TEST_EXECUTOR= -D TEST_WORKING_DIR=D:/C++/DesignPatterns/build/test -D TEST_EXTRA_ARGS= -D TEST_PROPERTIES= -D TEST_PREFIX= -D TEST_SUFFIX= -D TEST_FILTER= -D NO_PRETTY_TYPES=FALSE -D NO_PRETTY_VALUES=FALSE -D TEST_LIST=my_test_TESTS -D CTEST_FILE=D:/C++/DesignPatterns/build/test/my_test[1]_tests.cmake -D TEST_DISCOVERY_TIMEOUT=5 -D TEST_DISCOVERY_EXTRA_ARGS= -D TEST_XML_OUTPUT_DIR= -P D:/tools/Cmake/share/cmake-4.2/Modules/GoogleTestAddTests.cmake
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=D:\C++\DesignPatterns\RepoForCpp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking CXX executable my_test.exe"
+	cd /d D:\C++\DesignPatterns\RepoForCpp\build\test && $(CMAKE_COMMAND) -E cmake_link_script CMakeFiles\my_test.dir\link.txt --verbose=$(VERBOSE)
+	cd /d D:\C++\DesignPatterns\RepoForCpp\build\test && D:\tools\Cmake\bin\cmake.exe -D TEST_TARGET=my_test -D TEST_EXECUTABLE=D:/C++/DesignPatterns/RepoForCpp/build/test/my_test.exe -D TEST_EXECUTOR= -D TEST_WORKING_DIR=D:/C++/DesignPatterns/RepoForCpp/build/test -D TEST_EXTRA_ARGS= -D TEST_PROPERTIES= -D TEST_PREFIX= -D TEST_SUFFIX= -D TEST_FILTER= -D NO_PRETTY_TYPES=FALSE -D NO_PRETTY_VALUES=FALSE -D TEST_LIST=my_test_TESTS -D CTEST_FILE=D:/C++/DesignPatterns/RepoForCpp/build/test/my_test[1]_tests.cmake -D TEST_DISCOVERY_TIMEOUT=5 -D TEST_DISCOVERY_EXTRA_ARGS= -D TEST_XML_OUTPUT_DIR= -P D:/tools/Cmake/share/cmake-4.2/Modules/GoogleTestAddTests.cmake
 
 # Rule to build all files generated by this target.
 test/CMakeFiles/my_test.dir/build: test/my_test.exe
 .PHONY : test/CMakeFiles/my_test.dir/build
 
 test/CMakeFiles/my_test.dir/clean:
-	cd /d D:\C++\DesignPatterns\build\test && $(CMAKE_COMMAND) -P CMakeFiles\my_test.dir\cmake_clean.cmake
+	cd /d D:\C++\DesignPatterns\RepoForCpp\build\test && $(CMAKE_COMMAND) -P CMakeFiles\my_test.dir\cmake_clean.cmake
 .PHONY : test/CMakeFiles/my_test.dir/clean
 
 test/CMakeFiles/my_test.dir/depend:
-	$(CMAKE_COMMAND) -E cmake_depends "MinGW Makefiles" D:\C++\DesignPatterns D:\C++\DesignPatterns\test D:\C++\DesignPatterns\build D:\C++\DesignPatterns\build\test D:\C++\DesignPatterns\build\test\CMakeFiles\my_test.dir\DependInfo.cmake "--color=$(COLOR)" my_test
+	$(CMAKE_COMMAND) -E cmake_depends "MinGW Makefiles" D:\C++\DesignPatterns\RepoForCpp D:\C++\DesignPatterns\RepoForCpp\test D:\C++\DesignPatterns\RepoForCpp\build D:\C++\DesignPatterns\RepoForCpp\build\test D:\C++\DesignPatterns\RepoForCpp\build\test\CMakeFiles\my_test.dir\DependInfo.cmake "--color=$(COLOR)" my_test
 .PHONY : test/CMakeFiles/my_test.dir/depend
 

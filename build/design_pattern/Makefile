@@ -56,10 +56,10 @@ RM = D:\tools\Cmake\bin\cmake.exe -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = D:\C++\DesignPatterns
+CMAKE_SOURCE_DIR = D:\C++\DesignPatterns\RepoForCpp
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = D:\C++\DesignPatterns\build
+CMAKE_BINARY_DIR = D:\C++\DesignPatterns\RepoForCpp\build
 
 #=============================================================================
 # Targets provided globally by CMake.
@@ -141,14 +141,14 @@ install/strip/fast: preinstall/fast
 
 # The main all target
 all: cmake_check_build_system
-	cd /d D:\C++\DesignPatterns\build && $(CMAKE_COMMAND) -E cmake_progress_start D:\C++\DesignPatterns\build\CMakeFiles D:\C++\DesignPatterns\build\design_pattern\\CMakeFiles\progress.marks
-	cd /d D:\C++\DesignPatterns\build && $(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 design_pattern/all
-	$(CMAKE_COMMAND) -E cmake_progress_start D:\C++\DesignPatterns\build\CMakeFiles 0
+	cd /d D:\C++\DesignPatterns\RepoForCpp\build && $(CMAKE_COMMAND) -E cmake_progress_start D:\C++\DesignPatterns\RepoForCpp\build\CMakeFiles D:\C++\DesignPatterns\RepoForCpp\build\design_pattern\\CMakeFiles\progress.marks
+	cd /d D:\C++\DesignPatterns\RepoForCpp\build && $(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 design_pattern/all
+	$(CMAKE_COMMAND) -E cmake_progress_start D:\C++\DesignPatterns\RepoForCpp\build\CMakeFiles 0
 .PHONY : all
 
 # The main clean target
 clean:
-	cd /d D:\C++\DesignPatterns\build && $(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 design_pattern/clean
+	cd /d D:\C++\DesignPatterns\RepoForCpp\build && $(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 design_pattern/clean
 .PHONY : clean
 
 # The main clean target
@@ -157,22 +157,22 @@ clean/fast: clean
 
 # Prepare targets for installation.
 preinstall: all
-	cd /d D:\C++\DesignPatterns\build && $(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 design_pattern/preinstall
+	cd /d D:\C++\DesignPatterns\RepoForCpp\build && $(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 design_pattern/preinstall
 .PHONY : preinstall
 
 # Prepare targets for installation.
 preinstall/fast:
-	cd /d D:\C++\DesignPatterns\build && $(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 design_pattern/preinstall
+	cd /d D:\C++\DesignPatterns\RepoForCpp\build && $(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 design_pattern/preinstall
 .PHONY : preinstall/fast
 
 # clear depends
 depend:
-	cd /d D:\C++\DesignPatterns\build && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles\Makefile.cmake 1
+	cd /d D:\C++\DesignPatterns\RepoForCpp\build && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles\Makefile.cmake 1
 .PHONY : depend
 
 # Convenience name for target.
 design_pattern/CMakeFiles/design_pattern_lib.dir/rule:
-	cd /d D:\C++\DesignPatterns\build && $(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 design_pattern/CMakeFiles/design_pattern_lib.dir/rule
+	cd /d D:\C++\DesignPatterns\RepoForCpp\build && $(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 design_pattern/CMakeFiles/design_pattern_lib.dir/rule
 .PHONY : design_pattern/CMakeFiles/design_pattern_lib.dir/rule
 
 # Convenience name for target.
@@ -181,7 +181,7 @@ design_pattern_lib: design_pattern/CMakeFiles/design_pattern_lib.dir/rule
 
 # fast build rule for target.
 design_pattern_lib/fast:
-	cd /d D:\C++\DesignPatterns\build && $(MAKE) $(MAKESILENT) -f design_pattern\CMakeFiles\design_pattern_lib.dir\build.make design_pattern/CMakeFiles/design_pattern_lib.dir/build
+	cd /d D:\C++\DesignPatterns\RepoForCpp\build && $(MAKE) $(MAKESILENT) -f design_pattern\CMakeFiles\design_pattern_lib.dir\build.make design_pattern/CMakeFiles/design_pattern_lib.dir/build
 .PHONY : design_pattern_lib/fast
 
 src/add.obj: src/add.cpp.obj
@@ -189,7 +189,7 @@ src/add.obj: src/add.cpp.obj
 
 # target to build an object file
 src/add.cpp.obj:
-	cd /d D:\C++\DesignPatterns\build && $(MAKE) $(MAKESILENT) -f design_pattern\CMakeFiles\design_pattern_lib.dir\build.make design_pattern/CMakeFiles/design_pattern_lib.dir/src/add.cpp.obj
+	cd /d D:\C++\DesignPatterns\RepoForCpp\build && $(MAKE) $(MAKESILENT) -f design_pattern\CMakeFiles\design_pattern_lib.dir\build.make design_pattern/CMakeFiles/design_pattern_lib.dir/src/add.cpp.obj
 .PHONY : src/add.cpp.obj
 
 src/add.i: src/add.cpp.i
@@ -197,7 +197,7 @@ src/add.i: src/add.cpp.i
 
 # target to preprocess a source file
 src/add.cpp.i:
-	cd /d D:\C++\DesignPatterns\build && $(MAKE) $(MAKESILENT) -f design_pattern\CMakeFiles\design_pattern_lib.dir\build.make design_pattern/CMakeFiles/design_pattern_lib.dir/src/add.cpp.i
+	cd /d D:\C++\DesignPatterns\RepoForCpp\build && $(MAKE) $(MAKESILENT) -f design_pattern\CMakeFiles\design_pattern_lib.dir\build.make design_pattern/CMakeFiles/design_pattern_lib.dir/src/add.cpp.i
 .PHONY : src/add.cpp.i
 
 src/add.s: src/add.cpp.s
@@ -205,7 +205,7 @@ src/add.s: src/add.cpp.s
 
 # target to generate assembly for a file
 src/add.cpp.s:
-	cd /d D:\C++\DesignPatterns\build && $(MAKE) $(MAKESILENT) -f design_pattern\CMakeFiles\design_pattern_lib.dir\build.make design_pattern/CMakeFiles/design_pattern_lib.dir/src/add.cpp.s
+	cd /d D:\C++\DesignPatterns\RepoForCpp\build && $(MAKE) $(MAKESILENT) -f design_pattern\CMakeFiles\design_pattern_lib.dir\build.make design_pattern/CMakeFiles/design_pattern_lib.dir/src/add.cpp.s
 .PHONY : src/add.cpp.s
 
 # Help Target
@@ -236,6 +236,6 @@ help:
 # No rule that depends on this can have commands that come from listfiles
 # because they might be regenerated.
 cmake_check_build_system:
-	cd /d D:\C++\DesignPatterns\build && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles\Makefile.cmake 0
+	cd /d D:\C++\DesignPatterns\RepoForCpp\build && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles\Makefile.cmake 0
 .PHONY : cmake_check_build_system
 

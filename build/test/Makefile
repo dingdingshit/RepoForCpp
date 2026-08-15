@@ -56,10 +56,10 @@ RM = D:\tools\Cmake\bin\cmake.exe -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = D:\C++\DesignPatterns
+CMAKE_SOURCE_DIR = D:\C++\DesignPatterns\RepoForCpp
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = D:\C++\DesignPatterns\build
+CMAKE_BINARY_DIR = D:\C++\DesignPatterns\RepoForCpp\build
 
 #=============================================================================
 # Targets provided globally by CMake.
@@ -141,14 +141,14 @@ install/strip/fast: preinstall/fast
 
 # The main all target
 all: cmake_check_build_system
-	cd /d D:\C++\DesignPatterns\build && $(CMAKE_COMMAND) -E cmake_progress_start D:\C++\DesignPatterns\build\CMakeFiles D:\C++\DesignPatterns\build\test\\CMakeFiles\progress.marks
-	cd /d D:\C++\DesignPatterns\build && $(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 test/all
-	$(CMAKE_COMMAND) -E cmake_progress_start D:\C++\DesignPatterns\build\CMakeFiles 0
+	cd /d D:\C++\DesignPatterns\RepoForCpp\build && $(CMAKE_COMMAND) -E cmake_progress_start D:\C++\DesignPatterns\RepoForCpp\build\CMakeFiles D:\C++\DesignPatterns\RepoForCpp\build\test\\CMakeFiles\progress.marks
+	cd /d D:\C++\DesignPatterns\RepoForCpp\build && $(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 test/all
+	$(CMAKE_COMMAND) -E cmake_progress_start D:\C++\DesignPatterns\RepoForCpp\build\CMakeFiles 0
 .PHONY : all
 
 # The main clean target
 clean:
-	cd /d D:\C++\DesignPatterns\build && $(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 test/clean
+	cd /d D:\C++\DesignPatterns\RepoForCpp\build && $(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 test/clean
 .PHONY : clean
 
 # The main clean target
@@ -157,22 +157,22 @@ clean/fast: clean
 
 # Prepare targets for installation.
 preinstall: all
-	cd /d D:\C++\DesignPatterns\build && $(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 test/preinstall
+	cd /d D:\C++\DesignPatterns\RepoForCpp\build && $(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 test/preinstall
 .PHONY : preinstall
 
 # Prepare targets for installation.
 preinstall/fast:
-	cd /d D:\C++\DesignPatterns\build && $(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 test/preinstall
+	cd /d D:\C++\DesignPatterns\RepoForCpp\build && $(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 test/preinstall
 .PHONY : preinstall/fast
 
 # clear depends
 depend:
-	cd /d D:\C++\DesignPatterns\build && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles\Makefile.cmake 1
+	cd /d D:\C++\DesignPatterns\RepoForCpp\build && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles\Makefile.cmake 1
 .PHONY : depend
 
 # Convenience name for target.
 test/CMakeFiles/my_test.dir/rule:
-	cd /d D:\C++\DesignPatterns\build && $(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 test/CMakeFiles/my_test.dir/rule
+	cd /d D:\C++\DesignPatterns\RepoForCpp\build && $(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 test/CMakeFiles/my_test.dir/rule
 .PHONY : test/CMakeFiles/my_test.dir/rule
 
 # Convenience name for target.
@@ -181,15 +181,29 @@ my_test: test/CMakeFiles/my_test.dir/rule
 
 # fast build rule for target.
 my_test/fast:
-	cd /d D:\C++\DesignPatterns\build && $(MAKE) $(MAKESILENT) -f test\CMakeFiles\my_test.dir\build.make test/CMakeFiles/my_test.dir/build
+	cd /d D:\C++\DesignPatterns\RepoForCpp\build && $(MAKE) $(MAKESILENT) -f test\CMakeFiles\my_test.dir\build.make test/CMakeFiles/my_test.dir/build
 .PHONY : my_test/fast
+
+# Convenience name for target.
+test/CMakeFiles/test_stl.dir/rule:
+	cd /d D:\C++\DesignPatterns\RepoForCpp\build && $(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 test/CMakeFiles/test_stl.dir/rule
+.PHONY : test/CMakeFiles/test_stl.dir/rule
+
+# Convenience name for target.
+test_stl: test/CMakeFiles/test_stl.dir/rule
+.PHONY : test_stl
+
+# fast build rule for target.
+test_stl/fast:
+	cd /d D:\C++\DesignPatterns\RepoForCpp\build && $(MAKE) $(MAKESILENT) -f test\CMakeFiles\test_stl.dir\build.make test/CMakeFiles/test_stl.dir/build
+.PHONY : test_stl/fast
 
 test_add.obj: test_add.cpp.obj
 .PHONY : test_add.obj
 
 # target to build an object file
 test_add.cpp.obj:
-	cd /d D:\C++\DesignPatterns\build && $(MAKE) $(MAKESILENT) -f test\CMakeFiles\my_test.dir\build.make test/CMakeFiles/my_test.dir/test_add.cpp.obj
+	cd /d D:\C++\DesignPatterns\RepoForCpp\build && $(MAKE) $(MAKESILENT) -f test\CMakeFiles\my_test.dir\build.make test/CMakeFiles/my_test.dir/test_add.cpp.obj
 .PHONY : test_add.cpp.obj
 
 test_add.i: test_add.cpp.i
@@ -197,7 +211,7 @@ test_add.i: test_add.cpp.i
 
 # target to preprocess a source file
 test_add.cpp.i:
-	cd /d D:\C++\DesignPatterns\build && $(MAKE) $(MAKESILENT) -f test\CMakeFiles\my_test.dir\build.make test/CMakeFiles/my_test.dir/test_add.cpp.i
+	cd /d D:\C++\DesignPatterns\RepoForCpp\build && $(MAKE) $(MAKESILENT) -f test\CMakeFiles\my_test.dir\build.make test/CMakeFiles/my_test.dir/test_add.cpp.i
 .PHONY : test_add.cpp.i
 
 test_add.s: test_add.cpp.s
@@ -205,8 +219,32 @@ test_add.s: test_add.cpp.s
 
 # target to generate assembly for a file
 test_add.cpp.s:
-	cd /d D:\C++\DesignPatterns\build && $(MAKE) $(MAKESILENT) -f test\CMakeFiles\my_test.dir\build.make test/CMakeFiles/my_test.dir/test_add.cpp.s
+	cd /d D:\C++\DesignPatterns\RepoForCpp\build && $(MAKE) $(MAKESILENT) -f test\CMakeFiles\my_test.dir\build.make test/CMakeFiles/my_test.dir/test_add.cpp.s
 .PHONY : test_add.cpp.s
+
+test_stl.obj: test_stl.cpp.obj
+.PHONY : test_stl.obj
+
+# target to build an object file
+test_stl.cpp.obj:
+	cd /d D:\C++\DesignPatterns\RepoForCpp\build && $(MAKE) $(MAKESILENT) -f test\CMakeFiles\test_stl.dir\build.make test/CMakeFiles/test_stl.dir/test_stl.cpp.obj
+.PHONY : test_stl.cpp.obj
+
+test_stl.i: test_stl.cpp.i
+.PHONY : test_stl.i
+
+# target to preprocess a source file
+test_stl.cpp.i:
+	cd /d D:\C++\DesignPatterns\RepoForCpp\build && $(MAKE) $(MAKESILENT) -f test\CMakeFiles\test_stl.dir\build.make test/CMakeFiles/test_stl.dir/test_stl.cpp.i
+.PHONY : test_stl.cpp.i
+
+test_stl.s: test_stl.cpp.s
+.PHONY : test_stl.s
+
+# target to generate assembly for a file
+test_stl.cpp.s:
+	cd /d D:\C++\DesignPatterns\RepoForCpp\build && $(MAKE) $(MAKESILENT) -f test\CMakeFiles\test_stl.dir\build.make test/CMakeFiles/test_stl.dir/test_stl.cpp.s
+.PHONY : test_stl.cpp.s
 
 # Help Target
 help:
@@ -222,9 +260,13 @@ help:
 	@echo ... rebuild_cache
 	@echo ... test
 	@echo ... my_test
+	@echo ... test_stl
 	@echo ... test_add.obj
 	@echo ... test_add.i
 	@echo ... test_add.s
+	@echo ... test_stl.obj
+	@echo ... test_stl.i
+	@echo ... test_stl.s
 .PHONY : help
 
 
@@ -236,6 +278,6 @@ help:
 # No rule that depends on this can have commands that come from listfiles
 # because they might be regenerated.
 cmake_check_build_system:
-	cd /d D:\C++\DesignPatterns\build && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles\Makefile.cmake 0
+	cd /d D:\C++\DesignPatterns\RepoForCpp\build && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles\Makefile.cmake 0
 .PHONY : cmake_check_build_system
 
