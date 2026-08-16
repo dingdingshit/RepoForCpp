@@ -64,4 +64,27 @@ stl_practice/CMakeFiles/stl_practice.dir/src/algorithms.cpp.obj: \
  D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/uses_allocator.h \
  D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/uses_allocator_args.h \
  D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/tuple \
- D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/invoke.h
+ D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/invoke.h \
+ D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/algorithm \
+ D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stl_algo.h \
+ D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/algorithmfwd.h \
+ D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stl_heap.h \
+ D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/uniform_int_dist.h \
+ D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stl_tempbuf.h \
+ D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/cstdlib \
+ D:/mingw/mingw64/x86_64-w64-mingw32/include/stdlib.h \
+ D:/mingw/mingw64/x86_64-w64-mingw32/include/corecrt_wstdlib.h \
+ D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/limits.h \
+ D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/syslimits.h \
+ D:/mingw/mingw64/x86_64-w64-mingw32/include/limits.h \
+ D:/mingw/mingw64/x86_64-w64-mingw32/include/sec_api/stdlib_s.h \
+ D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/stdlib.h \
+ D:/mingw/mingw64/x86_64-w64-mingw32/include/malloc.h \
+ D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/mm_malloc.h \
+ D:/mingw/mingw64/x86_64-w64-mingw32/include/errno.h \
+ D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/std_abs.h \
+ D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/pstl/glue_algorithm_defs.h \
+ D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/pstl/execution_defs.h \
+ D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/numeric \
+ D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stl_numeric.h \
+ D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/pstl/glue_numeric_defs.h

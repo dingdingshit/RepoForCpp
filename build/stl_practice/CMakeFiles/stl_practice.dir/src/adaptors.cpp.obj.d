@@ -109,4 +109,33 @@ stl_practice/CMakeFiles/stl_practice.dir/src/adaptors.cpp.obj: \
  D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/cstdio \
  D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/cerrno \
  D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/charconv.h \
- D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/basic_string.tcc
+ D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/basic_string.tcc \
+ D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/stack \
+ D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/deque \
+ D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stl_deque.h \
+ D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/deque.tcc \
+ D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stl_stack.h \
+ D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/map \
+ D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stl_tree.h \
+ D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/ext/aligned_buffer.h \
+ D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/node_handle.h \
+ D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stl_map.h \
+ D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stl_multimap.h \
+ D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/set \
+ D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stl_set.h \
+ D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stl_multiset.h \
+ D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/queue \
+ D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stl_heap.h \
+ D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stl_queue.h \
+ D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/algorithm \
+ D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stl_algo.h \
+ D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/algorithmfwd.h \
+ D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/uniform_int_dist.h \
+ D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stl_tempbuf.h \
+ D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/pstl/glue_algorithm_defs.h \
+ D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/pstl/execution_defs.h \
+ D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/unordered_map \
+ D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/unordered_map.h \
+ D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/hashtable.h \
+ D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/hashtable_policy.h \
+ D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/enable_special_members.h
