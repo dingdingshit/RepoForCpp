@@ -3,8 +3,10 @@
 
 stl_practice/CMakeFiles/stl_practice.dir/src/adaptors.cpp.obj: D:/C++/DesignPatterns/RepoForCpp/stl_practice/src/adaptors.cpp \
   D:/C++/DesignPatterns/RepoForCpp/stl_practice/include/stl_practice/adaptors.h \
+  D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/algorithm \
   D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/backward/binders.h \
   D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bit \
+  D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/algorithmfwd.h \
   D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/alloc_traits.h \
   D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/allocator.h \
   D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/basic_string.h \
@@ -14,11 +16,15 @@ stl_practice/CMakeFiles/stl_practice.dir/src/adaptors.cpp.obj: D:/C++/DesignPatt
   D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/concept_check.h \
   D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/cpp_type_traits.h \
   D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/cxxabi_forced.h \
+  D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/deque.tcc \
+  D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/enable_special_members.h \
   D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/erase_if.h \
   D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/exception.h \
   D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/exception_defines.h \
   D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/functional_hash.h \
   D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/hash_bytes.h \
+  D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/hashtable.h \
+  D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/hashtable_policy.h \
   D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/invoke.h \
   D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/localefwd.h \
   D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/memory_resource.h \
@@ -27,6 +33,7 @@ stl_practice/CMakeFiles/stl_practice.dir/src/adaptors.cpp.obj: D:/C++/DesignPatt
   D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/new_allocator.h \
   D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/new_except.h \
   D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/new_throw.h \
+  D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/node_handle.h \
   D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/ostream_insert.h \
   D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/postypes.h \
   D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/predefined_ops.h \
@@ -36,18 +43,31 @@ stl_practice/CMakeFiles/stl_practice.dir/src/adaptors.cpp.obj: D:/C++/DesignPatt
   D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/std_abs.h \
   D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stdexcept_throw.h \
   D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stdexcept_throwfwd.h \
+  D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stl_algo.h \
   D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stl_algobase.h \
   D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stl_bvector.h \
   D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stl_construct.h \
+  D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stl_deque.h \
   D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stl_function.h \
+  D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stl_heap.h \
   D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stl_iterator.h \
   D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stl_iterator_base_funcs.h \
   D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stl_iterator_base_types.h \
+  D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stl_map.h \
+  D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stl_multimap.h \
+  D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stl_multiset.h \
   D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stl_pair.h \
+  D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stl_queue.h \
+  D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stl_set.h \
+  D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stl_stack.h \
+  D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stl_tempbuf.h \
+  D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stl_tree.h \
   D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stl_uninitialized.h \
   D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stl_vector.h \
   D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/string_view.tcc \
   D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stringfwd.h \
+  D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/uniform_int_dist.h \
+  D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/unordered_map.h \
   D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/uses_allocator.h \
   D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/uses_allocator_args.h \
   D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/utility.h \
@@ -63,19 +83,28 @@ stl_practice/CMakeFiles/stl_practice.dir/src/adaptors.cpp.obj: D:/C++/DesignPatt
   D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/cwchar \
   D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/debug/assertions.h \
   D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/debug/debug.h \
+  D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/deque \
+  D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/ext/aligned_buffer.h \
   D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/ext/alloc_traits.h \
   D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/ext/numeric_traits.h \
   D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/ext/string_conversions.h \
   D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/ext/type_traits.h \
   D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/initializer_list \
   D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/iosfwd \
+  D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/map \
   D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/new \
+  D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/pstl/execution_defs.h \
+  D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/pstl/glue_algorithm_defs.h \
   D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/pstl/pstl_config.h \
+  D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/queue \
+  D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/set \
+  D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/stack \
   D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/stdlib.h \
   D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/string \
   D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/string_view \
   D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/tuple \
   D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/type_traits \
+  D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/unordered_map \
   D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/vector \
   D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/x86_64-w64-mingw32/bits/c++allocator.h \
   D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/x86_64-w64-mingw32/bits/c++config.h \
@@ -711,9 +740,11 @@ stl_practice/CMakeFiles/stl_practice.dir/src/unordered.cpp.obj: D:/C++/DesignPat
   D:/mingw/mingw64/x86_64-w64-mingw32/include/wchar.h
 
 
-D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/cerrno:
-
 D:/C++/DesignPatterns/RepoForCpp/stl_practice/src/adaptors.cpp:
+
+D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/align.h:
+
+D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stl_multimap.h:
 
 D:/C++/DesignPatterns/RepoForCpp/stl_practice/src/sequence.cpp:
 
@@ -731,6 +762,22 @@ D:/C++/DesignPatterns/RepoForCpp/stl_practice/include/stl_practice/associative.h
 
 D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/backward/binders.h:
 
+D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/algorithm:
+
+D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bit:
+
+D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stl_iterator.h:
+
+D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/basic_string.h:
+
+D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stl_list.h:
+
+D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/ext/string_conversions.h:
+
+D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/algorithmfwd.h:
+
+D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/allocator.h:
+
 D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/cpp_type_traits.h:
 
 D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/range_access.h:
@@ -738,22 +785,6 @@ D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/range_access
 D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/functional_hash.h:
 
 D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/basic_string.tcc:
-
-D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/clocale:
-
-D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bit:
-
-D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stl_iterator.h:
-
-D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/allocator.h:
-
-D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/ext/alloc_traits.h:
-
-D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/version.h:
-
-D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/basic_string.h:
-
-D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/utility.h:
 
 D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stl_pair.h:
 
@@ -763,15 +794,29 @@ D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/x86_64-w64-mingw3
 
 D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/concept_check.h:
 
+D:/mingw/mingw64/x86_64-w64-mingw32/include/_mingw_mac.h:
+
+D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/node_handle.h:
+
 D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/cxxabi_forced.h:
-
-D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/erase_if.h:
-
-D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stringfwd.h:
 
 D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stdexcept_throwfwd.h:
 
 D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/requires_hosted.h:
+
+D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stringfwd.h:
+
+D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/erase_if.h:
+
+D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/deque.tcc:
+
+D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/enable_special_members.h:
+
+D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stl_heap.h:
+
+D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/syslimits.h:
+
+D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stl_deque.h:
 
 D:/mingw/mingw64/x86_64-w64-mingw32/include/_mingw_off_t.h:
 
@@ -781,37 +826,37 @@ D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/std_abs.h:
 
 D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/hash_bytes.h:
 
+D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/hashtable.h:
+
+D:/C++/DesignPatterns/RepoForCpp/stl_practice/include/stl_practice/algorithms.h:
+
+D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/postypes.h:
+
+D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/hashtable_policy.h:
+
 D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/invoke.h:
-
-D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/cwchar:
-
-D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/localefwd.h:
-
-D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/cctype:
 
 D:/C++/DesignPatterns/RepoForCpp/stl_practice/src/associative.cpp:
 
 D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stl_construct.h:
 
-D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/debug/debug.h:
+D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/cctype:
+
+D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/localefwd.h:
 
 D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/memory_resource.h:
 
-D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/memoryfwd.h:
-
 D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/cstddef:
+
+D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/memoryfwd.h:
 
 D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/predefined_ops.h:
 
 D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/move.h:
 
-D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stl_tree.h:
-
 D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/new_allocator.h:
 
-D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/exception_ptr.h:
-
-D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/uses_allocator.h:
+D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stl_tree.h:
 
 D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/new_except.h:
 
@@ -819,25 +864,13 @@ D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/new_throw.h:
 
 D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/ostream_insert.h:
 
-D:/C++/DesignPatterns/RepoForCpp/stl_practice/include/stl_practice/algorithms.h:
-
-D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/postypes.h:
-
 D:/mingw/mingw64/x86_64-w64-mingw32/include/sec_api/sys/timeb_s.h:
 
 D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/ptr_traits.h:
 
-D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/vector.tcc:
-
-D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/cstdio:
-
 D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stdexcept_throw.h:
 
-D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/debug/assertions.h:
-
-D:/mingw/mingw64/x86_64-w64-mingw32/include/swprintf.inl:
-
-D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/uses_allocator_args.h:
+D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stl_algo.h:
 
 D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stl_algobase.h:
 
@@ -845,13 +878,23 @@ D:/mingw/mingw64/x86_64-w64-mingw32/include/corecrt_wctype.h:
 
 D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stl_bvector.h:
 
+D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stl_map.h:
+
 D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stl_function.h:
 
 D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stl_iterator_base_funcs.h:
 
-D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/ext/numeric_traits.h:
-
 D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stl_iterator_base_types.h:
+
+D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stl_multiset.h:
+
+D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stl_queue.h:
+
+D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stl_set.h:
+
+D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stl_stack.h:
+
+D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stl_tempbuf.h:
 
 D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/string_view.tcc:
 
@@ -859,15 +902,49 @@ D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stl_uninitia
 
 D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stl_vector.h:
 
-D:/mingw/mingw64/x86_64-w64-mingw32/include/corecrt_wstdlib.h:
+D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/uniform_int_dist.h:
 
-D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/concepts:
+D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/unordered_map.h:
+
+D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/exception_ptr.h:
+
+D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/uses_allocator.h:
+
+D:/mingw/mingw64/x86_64-w64-mingw32/include/swprintf.inl:
+
+D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/uses_allocator_args.h:
+
+D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/utility.h:
+
+D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/cstdio:
+
+D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/vector.tcc:
+
+D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/version.h:
+
+D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/cerrno:
+
+D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/clocale:
+
+D:/mingw/mingw64/x86_64-w64-mingw32/include/corecrt_wstdlib.h:
 
 D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/cstdlib:
 
-D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stl_list.h:
+D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/concepts:
 
-D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/ext/string_conversions.h:
+D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/cwchar:
+
+D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/debug/assertions.h:
+
+D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/debug/debug.h:
+
+D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/deque:
+
+D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/ext/aligned_buffer.h:
+
+D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/ext/alloc_traits.h:
+
+D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/ext/numeric_traits.h:
 
 D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/ext/type_traits.h:
 
@@ -877,9 +954,23 @@ D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/initializer_list:
 
 D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/iosfwd:
 
+D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/map:
+
 D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/new:
 
+D:/mingw/mingw64/x86_64-w64-mingw32/include/sec_api/wchar_s.h:
+
+D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/pstl/execution_defs.h:
+
+D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/pstl/glue_algorithm_defs.h:
+
 D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/pstl/pstl_config.h:
+
+D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/queue:
+
+D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/set:
+
+D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/stack:
 
 D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/stdlib.h:
 
@@ -890,6 +981,8 @@ D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/string_view:
 D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/tuple:
 
 D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/type_traits:
+
+D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/unordered_map:
 
 D:/mingw/mingw64/x86_64-w64-mingw32/include/sec_api/stdio_s.h:
 
@@ -911,15 +1004,7 @@ D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/mm_malloc.h:
 
 D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/stddef.h:
 
-D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stl_deque.h:
-
-D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/syslimits.h:
-
 D:/mingw/mingw64/x86_64-w64-mingw32/include/_mingw.h:
-
-D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/node_handle.h:
-
-D:/mingw/mingw64/x86_64-w64-mingw32/include/_mingw_mac.h:
 
 D:/mingw/mingw64/x86_64-w64-mingw32/include/_mingw_secapi.h:
 
@@ -943,10 +1028,6 @@ D:/mingw/mingw64/x86_64-w64-mingw32/include/locale.h:
 
 D:/mingw/mingw64/x86_64-w64-mingw32/include/malloc.h:
 
-D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/pstl/execution_defs.h:
-
-D:/mingw/mingw64/x86_64-w64-mingw32/include/sec_api/wchar_s.h:
-
 D:/mingw/mingw64/x86_64-w64-mingw32/include/sec_api/wconio_s.h:
 
 D:/mingw/mingw64/x86_64-w64-mingw32/include/stddef.h:
@@ -959,23 +1040,7 @@ D:/mingw/mingw64/x86_64-w64-mingw32/include/wchar.h:
 
 D:/C++/DesignPatterns/RepoForCpp/stl_practice/src/algorithms.cpp:
 
-D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stl_map.h:
-
-D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/align.h:
-
-D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stl_multimap.h:
-
-D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stl_multiset.h:
-
 D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stl_relops.h:
-
-D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stl_set.h:
-
-D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/ext/aligned_buffer.h:
-
-D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/map:
-
-D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/set:
 
 D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/utility:
 
@@ -983,11 +1048,7 @@ D:/C++/DesignPatterns/RepoForCpp/stl_practice/include/stl_practice/sequence.h:
 
 D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/allocated_ptr.h:
 
-D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/deque.tcc:
-
 D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/list.tcc:
-
-D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/deque:
 
 D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/list:
 
@@ -1014,8 +1075,6 @@ D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/shared_ptr_a
 D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/shared_ptr_base.h:
 
 D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stl_raw_storage_iter.h:
-
-D:/mingw/mingw64/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/bits/stl_tempbuf.h:
 
 D:/C++/DesignPatterns/RepoForCpp/stl_practice/src/unordered.cpp:
 

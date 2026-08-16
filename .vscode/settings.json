@@ -1,4 +1,7 @@
 {
+    "editor.tokenColorCustomizations": {
+        "comments": "#338347" // 将注释颜色改为亮橙色
+    },
     "testMate.cpp.test.advancedExecutables": [
         {
             "pattern": "{build,Build,BUILD,out,Out,OUT}/**/*{test,Test,TEST}*",
