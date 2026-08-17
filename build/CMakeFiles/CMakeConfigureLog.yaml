@@ -2623,8 +2623,13 @@ events:
     checks:
       - "Detecting C compiler ABI info"
     directories:
+<<<<<<< HEAD
       source: "D:/C++/DesignPatterns/RepoForCpp/build/CMakeFiles/CMakeScratch/TryCompile-mlmojq"
       binary: "D:/C++/DesignPatterns/RepoForCpp/build/CMakeFiles/CMakeScratch/TryCompile-mlmojq"
+=======
+      source: "D:/C++/DesignPatterns/RepoForCpp/build/CMakeFiles/CMakeScratch/TryCompile-ne7gjz"
+      binary: "D:/C++/DesignPatterns/RepoForCpp/build/CMakeFiles/CMakeScratch/TryCompile-ne7gjz"
+>>>>>>> 794e1054c870442b8373aa8c59ce4db1388558b0
     cmakeVariables:
       CMAKE_C_FLAGS: ""
       CMAKE_C_FLAGS_DEBUG: "-g"
@@ -2633,6 +2638,7 @@ events:
       variable: "CMAKE_C_ABI_COMPILED"
       cached: true
       stdout: |
+<<<<<<< HEAD
         Change Dir: 'D:/C++/DesignPatterns/RepoForCpp/build/CMakeFiles/CMakeScratch/TryCompile-mlmojq'
         
         Run Build Command(s): D:/tools/Cmake/bin/cmake.exe -E env VERBOSE=1 D:/mingw/mingw64/bin/mingw32-make.exe -f Makefile cmTC_f67c8/fast
@@ -2640,6 +2646,15 @@ events:
         mingw32-make[1]: Entering directory 'D:/C++/DesignPatterns/RepoForCpp/build/CMakeFiles/CMakeScratch/TryCompile-mlmojq'
         Building C object CMakeFiles/cmTC_f67c8.dir/CMakeCCompilerABI.c.obj
         D:\\mingw\\mingw64\\bin\\cc.exe   -v -o CMakeFiles\\cmTC_f67c8.dir\\CMakeCCompilerABI.c.obj -c D:\\tools\\Cmake\\share\\cmake-4.2\\Modules\\CMakeCCompilerABI.c
+=======
+        Change Dir: 'D:/C++/DesignPatterns/RepoForCpp/build/CMakeFiles/CMakeScratch/TryCompile-ne7gjz'
+        
+        Run Build Command(s): D:/tools/Cmake/bin/cmake.exe -E env VERBOSE=1 D:/mingw/mingw64/bin/mingw32-make.exe -f Makefile cmTC_2c6ae/fast
+        D:/mingw/mingw64/bin/mingw32-make.exe  -f CMakeFiles\\cmTC_2c6ae.dir\\build.make CMakeFiles/cmTC_2c6ae.dir/build
+        mingw32-make[1]: Entering directory 'D:/C++/DesignPatterns/RepoForCpp/build/CMakeFiles/CMakeScratch/TryCompile-ne7gjz'
+        Building C object CMakeFiles/cmTC_2c6ae.dir/CMakeCCompilerABI.c.obj
+        D:\\mingw\\mingw64\\bin\\cc.exe   -v -o CMakeFiles\\cmTC_2c6ae.dir\\CMakeCCompilerABI.c.obj -c D:\\tools\\Cmake\\share\\cmake-4.2\\Modules\\CMakeCCompilerABI.c
+>>>>>>> 794e1054c870442b8373aa8c59ce4db1388558b0
         Using built-in specs.
         COLLECT_GCC=D:\\mingw\\mingw64\\bin\\cc.exe
         Target: x86_64-w64-mingw32
@@ -2647,8 +2662,13 @@ events:
         Thread model: win32
         Supported LTO compression algorithms: zlib
         gcc version 16.1.0 (x86_64-win32-seh-rev1, Built by MinGW-Builds project) 
+<<<<<<< HEAD
         COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_f67c8.dir\\CMakeCCompilerABI.c.obj' '-c' '-mtune=core2' '-march=nocona' '-dumpdir' 'CMakeFiles\\cmTC_f67c8.dir\\'
          D:/mingw/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/16.1.0/cc1.exe -quiet -v -iprefix D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/ -U_REENTRANT D:\\tools\\Cmake\\share\\cmake-4.2\\Modules\\CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles\\cmTC_f67c8.dir\\ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mtune=core2 -march=nocona -version -o C:\\Users\\L\\AppData\\Local\\Temp\\ccFCswGg.s
+=======
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_2c6ae.dir\\CMakeCCompilerABI.c.obj' '-c' '-mtune=core2' '-march=nocona' '-dumpdir' 'CMakeFiles\\cmTC_2c6ae.dir\\'
+         D:/mingw/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/16.1.0/cc1.exe -quiet -v -iprefix D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/ -U_REENTRANT D:\\tools\\Cmake\\share\\cmake-4.2\\Modules\\CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles\\cmTC_2c6ae.dir\\ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mtune=core2 -march=nocona -version -o C:\\Users\\L\\AppData\\Local\\Temp\\ccozKIvJ.s
+>>>>>>> 794e1054c870442b8373aa8c59ce4db1388558b0
         GNU C23 (x86_64-win32-seh-rev1, Built by MinGW-Builds project) version 16.1.0 (x86_64-w64-mingw32)
         	compiled by GNU C version 16.1.0, GMP version 6.2.1, MPFR version 4.1.0, MPC version 1.2.1, isl version isl-0.27-GMP
         
@@ -2665,6 +2685,7 @@ events:
          D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/include
         End of search list.
         Compiler executable checksum: 97cbd46d6c02c3d3f155a8d6adaee9f1
+<<<<<<< HEAD
         COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_f67c8.dir\\CMakeCCompilerABI.c.obj' '-c' '-mtune=core2' '-march=nocona' '-dumpdir' 'CMakeFiles\\cmTC_f67c8.dir\\'
          D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/bin/as.exe -v -o CMakeFiles\\cmTC_f67c8.dir\\CMakeCCompilerABI.c.obj C:\\Users\\L\\AppData\\Local\\Temp\\ccFCswGg.s
         GNU assembler version 2.46.0 (x86_64-w64-mingw32) using BFD version (GNU Binutils) 2.46.0.20260210
@@ -2673,6 +2694,16 @@ events:
         COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_f67c8.dir\\CMakeCCompilerABI.c.obj' '-c' '-mtune=core2' '-march=nocona' '-dumpdir' 'CMakeFiles\\cmTC_f67c8.dir\\CMakeCCompilerABI.c.'
         Linking C executable cmTC_f67c8.exe
         D:\\tools\\Cmake\\bin\\cmake.exe -E cmake_link_script CMakeFiles\\cmTC_f67c8.dir\\link.txt --verbose=1
+=======
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_2c6ae.dir\\CMakeCCompilerABI.c.obj' '-c' '-mtune=core2' '-march=nocona' '-dumpdir' 'CMakeFiles\\cmTC_2c6ae.dir\\'
+         D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/bin/as.exe -v -o CMakeFiles\\cmTC_2c6ae.dir\\CMakeCCompilerABI.c.obj C:\\Users\\L\\AppData\\Local\\Temp\\ccozKIvJ.s
+        GNU assembler version 2.46.0 (x86_64-w64-mingw32) using BFD version (GNU Binutils) 2.46.0.20260210
+        COMPILER_PATH=D:/mingw/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/16.1.0/;D:/mingw/mingw64/bin/../libexec/gcc/;D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/bin/
+        LIBRARY_PATH=D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/;D:/mingw/mingw64/bin/../lib/gcc/;D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/;D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../lib/;D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/;D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_2c6ae.dir\\CMakeCCompilerABI.c.obj' '-c' '-mtune=core2' '-march=nocona' '-dumpdir' 'CMakeFiles\\cmTC_2c6ae.dir\\CMakeCCompilerABI.c.'
+        Linking C executable cmTC_2c6ae.exe
+        D:\\tools\\Cmake\\bin\\cmake.exe -E cmake_link_script CMakeFiles\\cmTC_2c6ae.dir\\link.txt --verbose=1
+>>>>>>> 794e1054c870442b8373aa8c59ce4db1388558b0
         Using built-in specs.
         COLLECT_GCC=D:\\mingw\\mingw64\\bin\\cc.exe
         COLLECT_LTO_WRAPPER=D:/mingw/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/16.1.0/lto-wrapper.exe
@@ -2683,6 +2714,7 @@ events:
         gcc version 16.1.0 (x86_64-win32-seh-rev1, Built by MinGW-Builds project) 
         COMPILER_PATH=D:/mingw/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/16.1.0/;D:/mingw/mingw64/bin/../libexec/gcc/;D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/bin/
         LIBRARY_PATH=D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/;D:/mingw/mingw64/bin/../lib/gcc/;D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/;D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../lib/;D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/;D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../
+<<<<<<< HEAD
         COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_f67c8.exe' '-mtune=core2' '-march=nocona' '-dumpdir' 'cmTC_f67c8.'
          D:/mingw/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/16.1.0/collect2.exe -plugin D:/mingw/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/16.1.0/liblto_plugin.dll -plugin-opt=D:/mingw/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/16.1.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\\Users\\L\\AppData\\Local\\Temp\\ccu03LOj.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_eh -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-liconv -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_eh -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 --sysroot=C:/buildroot/x86_64-1610-win32-seh-ucrt-rt_v14-rev1/mingw64 -m i386pep -Bdynamic -o cmTC_f67c8.exe D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/crtbegin.o -LD:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0 -LD:/mingw/mingw64/bin/../lib/gcc -LD:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib -LD:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../lib -LD:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib -LD:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../.. -v --whole-archive CMakeFiles\\cmTC_f67c8.dir/objects.a --no-whole-archive --out-implib libcmTC_f67c8.dll.a --major-image-version 0 --minor-image-version 0 -lmingw32 -lgcc -lgcc_eh -lmingwex -lmsvcrt -lkernel32 -ladvapi32 -lshell32 -luser32 -lkernel32 -liconv -lmingw32 -lgcc -lgcc_eh -lmingwex -lmsvcrt -lkernel32 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/crtend.o
         collect2 version 16.1.0
@@ -2693,6 +2725,18 @@ events:
         D:\\mingw\\mingw64\\bin\\ar.exe qc CMakeFiles\\cmTC_f67c8.dir/objects.a @CMakeFiles\\cmTC_f67c8.dir\\objects1.rsp
         D:\\mingw\\mingw64\\bin\\cc.exe  -v -Wl,-v -Wl,--whole-archive CMakeFiles\\cmTC_f67c8.dir/objects.a -Wl,--no-whole-archive -o cmTC_f67c8.exe -Wl,--out-implib,libcmTC_f67c8.dll.a -Wl,--major-image-version,0,--minor-image-version,0
         mingw32-make[1]: Leaving directory 'D:/C++/DesignPatterns/RepoForCpp/build/CMakeFiles/CMakeScratch/TryCompile-mlmojq'
+=======
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_2c6ae.exe' '-mtune=core2' '-march=nocona' '-dumpdir' 'cmTC_2c6ae.'
+         D:/mingw/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/16.1.0/collect2.exe -plugin D:/mingw/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/16.1.0/liblto_plugin.dll -plugin-opt=D:/mingw/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/16.1.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\\Users\\L\\AppData\\Local\\Temp\\ccCEJjkW.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_eh -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-liconv -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_eh -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 --sysroot=C:/buildroot/x86_64-1610-win32-seh-ucrt-rt_v14-rev1/mingw64 -m i386pep -Bdynamic -o cmTC_2c6ae.exe D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/crtbegin.o -LD:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0 -LD:/mingw/mingw64/bin/../lib/gcc -LD:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib -LD:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../lib -LD:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib -LD:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../.. -v --whole-archive CMakeFiles\\cmTC_2c6ae.dir/objects.a --no-whole-archive --out-implib libcmTC_2c6ae.dll.a --major-image-version 0 --minor-image-version 0 -lmingw32 -lgcc -lgcc_eh -lmingwex -lmsvcrt -lkernel32 -ladvapi32 -lshell32 -luser32 -lkernel32 -liconv -lmingw32 -lgcc -lgcc_eh -lmingwex -lmsvcrt -lkernel32 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/crtend.o
+        collect2 version 16.1.0
+        D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/bin/ld.exe -plugin D:/mingw/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/16.1.0/liblto_plugin.dll -plugin-opt=D:/mingw/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/16.1.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\\Users\\L\\AppData\\Local\\Temp\\ccCEJjkW.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_eh -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-liconv -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_eh -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 --sysroot=C:/buildroot/x86_64-1610-win32-seh-ucrt-rt_v14-rev1/mingw64 -m i386pep -Bdynamic -o cmTC_2c6ae.exe D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/crtbegin.o -LD:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0 -LD:/mingw/mingw64/bin/../lib/gcc -LD:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib -LD:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../lib -LD:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib -LD:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../.. -v --whole-archive CMakeFiles\\cmTC_2c6ae.dir/objects.a --no-whole-archive --out-implib libcmTC_2c6ae.dll.a --major-image-version 0 --minor-image-version 0 -lmingw32 -lgcc -lgcc_eh -lmingwex -lmsvcrt -lkernel32 -ladvapi32 -lshell32 -luser32 -lkernel32 -liconv -lmingw32 -lgcc -lgcc_eh -lmingwex -lmsvcrt -lkernel32 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/crtend.o
+        GNU ld (GNU Binutils) 2.46.0.20260210
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_2c6ae.exe' '-mtune=core2' '-march=nocona' '-dumpdir' 'cmTC_2c6ae.'
+        D:\\tools\\Cmake\\bin\\cmake.exe -E rm -f CMakeFiles\\cmTC_2c6ae.dir/objects.a
+        D:\\mingw\\mingw64\\bin\\ar.exe qc CMakeFiles\\cmTC_2c6ae.dir/objects.a @CMakeFiles\\cmTC_2c6ae.dir\\objects1.rsp
+        D:\\mingw\\mingw64\\bin\\cc.exe  -v -Wl,-v -Wl,--whole-archive CMakeFiles\\cmTC_2c6ae.dir/objects.a -Wl,--no-whole-archive -o cmTC_2c6ae.exe -Wl,--out-implib,libcmTC_2c6ae.dll.a -Wl,--major-image-version,0,--minor-image-version,0
+        mingw32-make[1]: Leaving directory 'D:/C++/DesignPatterns/RepoForCpp/build/CMakeFiles/CMakeScratch/TryCompile-ne7gjz'
+>>>>>>> 794e1054c870442b8373aa8c59ce4db1388558b0
         
       exitCode: 0
   -
@@ -2725,6 +2769,7 @@ events:
       Parsed C implicit link information:
         link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
         linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)))("|,| |$)]
+<<<<<<< HEAD
         ignore line: [Change Dir: 'D:/C++/DesignPatterns/RepoForCpp/build/CMakeFiles/CMakeScratch/TryCompile-mlmojq']
         ignore line: []
         ignore line: [Run Build Command(s): D:/tools/Cmake/bin/cmake.exe -E env VERBOSE=1 D:/mingw/mingw64/bin/mingw32-make.exe -f Makefile cmTC_f67c8/fast]
@@ -2732,6 +2777,15 @@ events:
         ignore line: [mingw32-make[1]: Entering directory 'D:/C++/DesignPatterns/RepoForCpp/build/CMakeFiles/CMakeScratch/TryCompile-mlmojq']
         ignore line: [Building C object CMakeFiles/cmTC_f67c8.dir/CMakeCCompilerABI.c.obj]
         ignore line: [D:\\mingw\\mingw64\\bin\\cc.exe   -v -o CMakeFiles\\cmTC_f67c8.dir\\CMakeCCompilerABI.c.obj -c D:\\tools\\Cmake\\share\\cmake-4.2\\Modules\\CMakeCCompilerABI.c]
+=======
+        ignore line: [Change Dir: 'D:/C++/DesignPatterns/RepoForCpp/build/CMakeFiles/CMakeScratch/TryCompile-ne7gjz']
+        ignore line: []
+        ignore line: [Run Build Command(s): D:/tools/Cmake/bin/cmake.exe -E env VERBOSE=1 D:/mingw/mingw64/bin/mingw32-make.exe -f Makefile cmTC_2c6ae/fast]
+        ignore line: [D:/mingw/mingw64/bin/mingw32-make.exe  -f CMakeFiles\\cmTC_2c6ae.dir\\build.make CMakeFiles/cmTC_2c6ae.dir/build]
+        ignore line: [mingw32-make[1]: Entering directory 'D:/C++/DesignPatterns/RepoForCpp/build/CMakeFiles/CMakeScratch/TryCompile-ne7gjz']
+        ignore line: [Building C object CMakeFiles/cmTC_2c6ae.dir/CMakeCCompilerABI.c.obj]
+        ignore line: [D:\\mingw\\mingw64\\bin\\cc.exe   -v -o CMakeFiles\\cmTC_2c6ae.dir\\CMakeCCompilerABI.c.obj -c D:\\tools\\Cmake\\share\\cmake-4.2\\Modules\\CMakeCCompilerABI.c]
+>>>>>>> 794e1054c870442b8373aa8c59ce4db1388558b0
         ignore line: [Using built-in specs.]
         ignore line: [COLLECT_GCC=D:\\mingw\\mingw64\\bin\\cc.exe]
         ignore line: [Target: x86_64-w64-mingw32]
@@ -2739,8 +2793,13 @@ events:
         ignore line: [Thread model: win32]
         ignore line: [Supported LTO compression algorithms: zlib]
         ignore line: [gcc version 16.1.0 (x86_64-win32-seh-rev1  Built by MinGW-Builds project) ]
+<<<<<<< HEAD
         ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_f67c8.dir\\CMakeCCompilerABI.c.obj' '-c' '-mtune=core2' '-march=nocona' '-dumpdir' 'CMakeFiles\\cmTC_f67c8.dir\\']
         ignore line: [ D:/mingw/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/16.1.0/cc1.exe -quiet -v -iprefix D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/ -U_REENTRANT D:\\tools\\Cmake\\share\\cmake-4.2\\Modules\\CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles\\cmTC_f67c8.dir\\ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mtune=core2 -march=nocona -version -o C:\\Users\\L\\AppData\\Local\\Temp\\ccFCswGg.s]
+=======
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_2c6ae.dir\\CMakeCCompilerABI.c.obj' '-c' '-mtune=core2' '-march=nocona' '-dumpdir' 'CMakeFiles\\cmTC_2c6ae.dir\\']
+        ignore line: [ D:/mingw/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/16.1.0/cc1.exe -quiet -v -iprefix D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/ -U_REENTRANT D:\\tools\\Cmake\\share\\cmake-4.2\\Modules\\CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles\\cmTC_2c6ae.dir\\ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mtune=core2 -march=nocona -version -o C:\\Users\\L\\AppData\\Local\\Temp\\ccozKIvJ.s]
+>>>>>>> 794e1054c870442b8373aa8c59ce4db1388558b0
         ignore line: [GNU C23 (x86_64-win32-seh-rev1  Built by MinGW-Builds project) version 16.1.0 (x86_64-w64-mingw32)]
         ignore line: [	compiled by GNU C version 16.1.0  GMP version 6.2.1  MPFR version 4.1.0  MPC version 1.2.1  isl version isl-0.27-GMP]
         ignore line: []
@@ -2757,8 +2816,13 @@ events:
         ignore line: [ D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/include]
         ignore line: [End of search list.]
         ignore line: [Compiler executable checksum: 97cbd46d6c02c3d3f155a8d6adaee9f1]
+<<<<<<< HEAD
         ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_f67c8.dir\\CMakeCCompilerABI.c.obj' '-c' '-mtune=core2' '-march=nocona' '-dumpdir' 'CMakeFiles\\cmTC_f67c8.dir\\']
         ignore line: [ D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/bin/as.exe -v -o CMakeFiles\\cmTC_f67c8.dir\\CMakeCCompilerABI.c.obj C:\\Users\\L\\AppData\\Local\\Temp\\ccFCswGg.s]
+=======
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_2c6ae.dir\\CMakeCCompilerABI.c.obj' '-c' '-mtune=core2' '-march=nocona' '-dumpdir' 'CMakeFiles\\cmTC_2c6ae.dir\\']
+        ignore line: [ D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/bin/as.exe -v -o CMakeFiles\\cmTC_2c6ae.dir\\CMakeCCompilerABI.c.obj C:\\Users\\L\\AppData\\Local\\Temp\\ccozKIvJ.s]
+>>>>>>> 794e1054c870442b8373aa8c59ce4db1388558b0
         ignore line: [GNU assembler version 2.46.0 (x86_64-w64-mingw32) using BFD version (GNU Binutils) 2.46.0.20260210]
         ignore line: [COMPILER_PATH=D:/mingw/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/16.1.0/]
         ignore line: [D:/mingw/mingw64/bin/../libexec/gcc/]
@@ -2769,9 +2833,15 @@ events:
         ignore line: [D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../lib/]
         ignore line: [D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/]
         ignore line: [D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../]
+<<<<<<< HEAD
         ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_f67c8.dir\\CMakeCCompilerABI.c.obj' '-c' '-mtune=core2' '-march=nocona' '-dumpdir' 'CMakeFiles\\cmTC_f67c8.dir\\CMakeCCompilerABI.c.']
         ignore line: [Linking C executable cmTC_f67c8.exe]
         ignore line: [D:\\tools\\Cmake\\bin\\cmake.exe -E cmake_link_script CMakeFiles\\cmTC_f67c8.dir\\link.txt --verbose=1]
+=======
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_2c6ae.dir\\CMakeCCompilerABI.c.obj' '-c' '-mtune=core2' '-march=nocona' '-dumpdir' 'CMakeFiles\\cmTC_2c6ae.dir\\CMakeCCompilerABI.c.']
+        ignore line: [Linking C executable cmTC_2c6ae.exe]
+        ignore line: [D:\\tools\\Cmake\\bin\\cmake.exe -E cmake_link_script CMakeFiles\\cmTC_2c6ae.dir\\link.txt --verbose=1]
+>>>>>>> 794e1054c870442b8373aa8c59ce4db1388558b0
         ignore line: [Using built-in specs.]
         ignore line: [COLLECT_GCC=D:\\mingw\\mingw64\\bin\\cc.exe]
         ignore line: [COLLECT_LTO_WRAPPER=D:/mingw/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/16.1.0/lto-wrapper.exe]
@@ -2789,13 +2859,22 @@ events:
         ignore line: [D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../lib/]
         ignore line: [D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/]
         ignore line: [D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../]
+<<<<<<< HEAD
         ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_f67c8.exe' '-mtune=core2' '-march=nocona' '-dumpdir' 'cmTC_f67c8.']
         link line: [ D:/mingw/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/16.1.0/collect2.exe -plugin D:/mingw/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/16.1.0/liblto_plugin.dll -plugin-opt=D:/mingw/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/16.1.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\\Users\\L\\AppData\\Local\\Temp\\ccu03LOj.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_eh -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-liconv -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_eh -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 --sysroot=C:/buildroot/x86_64-1610-win32-seh-ucrt-rt_v14-rev1/mingw64 -m i386pep -Bdynamic -o cmTC_f67c8.exe D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/crtbegin.o -LD:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0 -LD:/mingw/mingw64/bin/../lib/gcc -LD:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib -LD:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../lib -LD:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib -LD:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../.. -v --whole-archive CMakeFiles\\cmTC_f67c8.dir/objects.a --no-whole-archive --out-implib libcmTC_f67c8.dll.a --major-image-version 0 --minor-image-version 0 -lmingw32 -lgcc -lgcc_eh -lmingwex -lmsvcrt -lkernel32 -ladvapi32 -lshell32 -luser32 -lkernel32 -liconv -lmingw32 -lgcc -lgcc_eh -lmingwex -lmsvcrt -lkernel32 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/crtend.o]
+=======
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_2c6ae.exe' '-mtune=core2' '-march=nocona' '-dumpdir' 'cmTC_2c6ae.']
+        link line: [ D:/mingw/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/16.1.0/collect2.exe -plugin D:/mingw/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/16.1.0/liblto_plugin.dll -plugin-opt=D:/mingw/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/16.1.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\\Users\\L\\AppData\\Local\\Temp\\ccCEJjkW.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_eh -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-liconv -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_eh -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 --sysroot=C:/buildroot/x86_64-1610-win32-seh-ucrt-rt_v14-rev1/mingw64 -m i386pep -Bdynamic -o cmTC_2c6ae.exe D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/crtbegin.o -LD:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0 -LD:/mingw/mingw64/bin/../lib/gcc -LD:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib -LD:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../lib -LD:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib -LD:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../.. -v --whole-archive CMakeFiles\\cmTC_2c6ae.dir/objects.a --no-whole-archive --out-implib libcmTC_2c6ae.dll.a --major-image-version 0 --minor-image-version 0 -lmingw32 -lgcc -lgcc_eh -lmingwex -lmsvcrt -lkernel32 -ladvapi32 -lshell32 -luser32 -lkernel32 -liconv -lmingw32 -lgcc -lgcc_eh -lmingwex -lmsvcrt -lkernel32 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/crtend.o]
+>>>>>>> 794e1054c870442b8373aa8c59ce4db1388558b0
           arg [D:/mingw/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/16.1.0/collect2.exe] ==> ignore
           arg [-plugin] ==> ignore
           arg [D:/mingw/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/16.1.0/liblto_plugin.dll] ==> ignore
           arg [-plugin-opt=D:/mingw/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/16.1.0/lto-wrapper.exe] ==> ignore
+<<<<<<< HEAD
           arg [-plugin-opt=-fresolution=C:\\Users\\L\\AppData\\Local\\Temp\\ccu03LOj.res] ==> ignore
+=======
+          arg [-plugin-opt=-fresolution=C:\\Users\\L\\AppData\\Local\\Temp\\ccCEJjkW.res] ==> ignore
+>>>>>>> 794e1054c870442b8373aa8c59ce4db1388558b0
           arg [-plugin-opt=-pass-through=-lmingw32] ==> ignore
           arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
           arg [-plugin-opt=-pass-through=-lgcc_eh] ==> ignore
@@ -2818,7 +2897,11 @@ events:
           arg [i386pep] ==> ignore
           arg [-Bdynamic] ==> search dynamic
           arg [-o] ==> ignore
+<<<<<<< HEAD
           arg [cmTC_f67c8.exe] ==> ignore
+=======
+          arg [cmTC_2c6ae.exe] ==> ignore
+>>>>>>> 794e1054c870442b8373aa8c59ce4db1388558b0
           arg [D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o] ==> obj [D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o]
           arg [D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/crtbegin.o] ==> obj [D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/crtbegin.o]
           arg [-LD:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0] ==> dir [D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0]
@@ -2829,10 +2912,17 @@ events:
           arg [-LD:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../..] ==> dir [D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../..]
           arg [-v] ==> ignore
           arg [--whole-archive] ==> ignore
+<<<<<<< HEAD
           arg [CMakeFiles\\cmTC_f67c8.dir/objects.a] ==> ignore
           arg [--no-whole-archive] ==> ignore
           arg [--out-implib] ==> ignore
           arg [libcmTC_f67c8.dll.a] ==> ignore
+=======
+          arg [CMakeFiles\\cmTC_2c6ae.dir/objects.a] ==> ignore
+          arg [--no-whole-archive] ==> ignore
+          arg [--out-implib] ==> ignore
+          arg [libcmTC_2c6ae.dll.a] ==> ignore
+>>>>>>> 794e1054c870442b8373aa8c59ce4db1388558b0
           arg [--major-image-version] ==> ignore
           arg [0] ==> ignore
           arg [--minor-image-version] ==> ignore
@@ -2914,8 +3004,13 @@ events:
     checks:
       - "Detecting CXX compiler ABI info"
     directories:
+<<<<<<< HEAD
       source: "D:/C++/DesignPatterns/RepoForCpp/build/CMakeFiles/CMakeScratch/TryCompile-h7hwub"
       binary: "D:/C++/DesignPatterns/RepoForCpp/build/CMakeFiles/CMakeScratch/TryCompile-h7hwub"
+=======
+      source: "D:/C++/DesignPatterns/RepoForCpp/build/CMakeFiles/CMakeScratch/TryCompile-zfhsku"
+      binary: "D:/C++/DesignPatterns/RepoForCpp/build/CMakeFiles/CMakeScratch/TryCompile-zfhsku"
+>>>>>>> 794e1054c870442b8373aa8c59ce4db1388558b0
     cmakeVariables:
       CMAKE_CXX_FLAGS: ""
       CMAKE_CXX_FLAGS_DEBUG: "-g"
@@ -2925,6 +3020,7 @@ events:
       variable: "CMAKE_CXX_ABI_COMPILED"
       cached: true
       stdout: |
+<<<<<<< HEAD
         Change Dir: 'D:/C++/DesignPatterns/RepoForCpp/build/CMakeFiles/CMakeScratch/TryCompile-h7hwub'
         
         Run Build Command(s): D:/tools/Cmake/bin/cmake.exe -E env VERBOSE=1 D:/mingw/mingw64/bin/mingw32-make.exe -f Makefile cmTC_61639/fast
@@ -2932,6 +3028,15 @@ events:
         mingw32-make[1]: Entering directory 'D:/C++/DesignPatterns/RepoForCpp/build/CMakeFiles/CMakeScratch/TryCompile-h7hwub'
         Building CXX object CMakeFiles/cmTC_61639.dir/CMakeCXXCompilerABI.cpp.obj
         D:\\mingw\\mingw64\\bin\\c++.exe   -v -o CMakeFiles\\cmTC_61639.dir\\CMakeCXXCompilerABI.cpp.obj -c D:\\tools\\Cmake\\share\\cmake-4.2\\Modules\\CMakeCXXCompilerABI.cpp
+=======
+        Change Dir: 'D:/C++/DesignPatterns/RepoForCpp/build/CMakeFiles/CMakeScratch/TryCompile-zfhsku'
+        
+        Run Build Command(s): D:/tools/Cmake/bin/cmake.exe -E env VERBOSE=1 D:/mingw/mingw64/bin/mingw32-make.exe -f Makefile cmTC_3e415/fast
+        D:/mingw/mingw64/bin/mingw32-make.exe  -f CMakeFiles\\cmTC_3e415.dir\\build.make CMakeFiles/cmTC_3e415.dir/build
+        mingw32-make[1]: Entering directory 'D:/C++/DesignPatterns/RepoForCpp/build/CMakeFiles/CMakeScratch/TryCompile-zfhsku'
+        Building CXX object CMakeFiles/cmTC_3e415.dir/CMakeCXXCompilerABI.cpp.obj
+        D:\\mingw\\mingw64\\bin\\c++.exe   -v -o CMakeFiles\\cmTC_3e415.dir\\CMakeCXXCompilerABI.cpp.obj -c D:\\tools\\Cmake\\share\\cmake-4.2\\Modules\\CMakeCXXCompilerABI.cpp
+>>>>>>> 794e1054c870442b8373aa8c59ce4db1388558b0
         Using built-in specs.
         COLLECT_GCC=D:\\mingw\\mingw64\\bin\\c++.exe
         Target: x86_64-w64-mingw32
@@ -2939,8 +3044,13 @@ events:
         Thread model: win32
         Supported LTO compression algorithms: zlib
         gcc version 16.1.0 (x86_64-win32-seh-rev1, Built by MinGW-Builds project) 
+<<<<<<< HEAD
         COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_61639.dir\\CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=core2' '-march=nocona' '-dumpdir' 'CMakeFiles\\cmTC_61639.dir\\'
          D:/mingw/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/16.1.0/cc1plus.exe -quiet -v -iprefix D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/ -U_REENTRANT D:\\tools\\Cmake\\share\\cmake-4.2\\Modules\\CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles\\cmTC_61639.dir\\ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=core2 -march=nocona -version -o C:\\Users\\L\\AppData\\Local\\Temp\\ccczLmyE.s
+=======
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_3e415.dir\\CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=core2' '-march=nocona' '-dumpdir' 'CMakeFiles\\cmTC_3e415.dir\\'
+         D:/mingw/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/16.1.0/cc1plus.exe -quiet -v -iprefix D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/ -U_REENTRANT D:\\tools\\Cmake\\share\\cmake-4.2\\Modules\\CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles\\cmTC_3e415.dir\\ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=core2 -march=nocona -version -o C:\\Users\\L\\AppData\\Local\\Temp\\ccmCU9zf.s
+>>>>>>> 794e1054c870442b8373aa8c59ce4db1388558b0
         GNU C++20 (x86_64-win32-seh-rev1, Built by MinGW-Builds project) version 16.1.0 (x86_64-w64-mingw32)
         	compiled by GNU C version 16.1.0, GMP version 6.2.1, MPFR version 4.1.0, MPC version 1.2.1, isl version isl-0.27-GMP
         
@@ -2963,6 +3073,7 @@ events:
          D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/include
         End of search list.
         Compiler executable checksum: 67073c19ebe86f655c7dcf5527c85798
+<<<<<<< HEAD
         COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_61639.dir\\CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=core2' '-march=nocona' '-dumpdir' 'CMakeFiles\\cmTC_61639.dir\\'
          D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/bin/as.exe -v -o CMakeFiles\\cmTC_61639.dir\\CMakeCXXCompilerABI.cpp.obj C:\\Users\\L\\AppData\\Local\\Temp\\ccczLmyE.s
         GNU assembler version 2.46.0 (x86_64-w64-mingw32) using BFD version (GNU Binutils) 2.46.0.20260210
@@ -2971,6 +3082,16 @@ events:
         COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_61639.dir\\CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=core2' '-march=nocona' '-dumpdir' 'CMakeFiles\\cmTC_61639.dir\\CMakeCXXCompilerABI.cpp.'
         Linking CXX executable cmTC_61639.exe
         D:\\tools\\Cmake\\bin\\cmake.exe -E cmake_link_script CMakeFiles\\cmTC_61639.dir\\link.txt --verbose=1
+=======
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_3e415.dir\\CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=core2' '-march=nocona' '-dumpdir' 'CMakeFiles\\cmTC_3e415.dir\\'
+         D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/bin/as.exe -v -o CMakeFiles\\cmTC_3e415.dir\\CMakeCXXCompilerABI.cpp.obj C:\\Users\\L\\AppData\\Local\\Temp\\ccmCU9zf.s
+        GNU assembler version 2.46.0 (x86_64-w64-mingw32) using BFD version (GNU Binutils) 2.46.0.20260210
+        COMPILER_PATH=D:/mingw/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/16.1.0/;D:/mingw/mingw64/bin/../libexec/gcc/;D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/bin/
+        LIBRARY_PATH=D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/;D:/mingw/mingw64/bin/../lib/gcc/;D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/;D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../lib/;D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/;D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_3e415.dir\\CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=core2' '-march=nocona' '-dumpdir' 'CMakeFiles\\cmTC_3e415.dir\\CMakeCXXCompilerABI.cpp.'
+        Linking CXX executable cmTC_3e415.exe
+        D:\\tools\\Cmake\\bin\\cmake.exe -E cmake_link_script CMakeFiles\\cmTC_3e415.dir\\link.txt --verbose=1
+>>>>>>> 794e1054c870442b8373aa8c59ce4db1388558b0
         Using built-in specs.
         COLLECT_GCC=D:\\mingw\\mingw64\\bin\\c++.exe
         COLLECT_LTO_WRAPPER=D:/mingw/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/16.1.0/lto-wrapper.exe
@@ -2981,6 +3102,7 @@ events:
         gcc version 16.1.0 (x86_64-win32-seh-rev1, Built by MinGW-Builds project) 
         COMPILER_PATH=D:/mingw/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/16.1.0/;D:/mingw/mingw64/bin/../libexec/gcc/;D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/bin/
         LIBRARY_PATH=D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/;D:/mingw/mingw64/bin/../lib/gcc/;D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/;D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../lib/;D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/;D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../
+<<<<<<< HEAD
         COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_61639.exe' '-shared-libgcc' '-mtune=core2' '-march=nocona' '-dumpdir' 'cmTC_61639.'
          D:/mingw/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/16.1.0/collect2.exe -plugin D:/mingw/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/16.1.0/liblto_plugin.dll -plugin-opt=D:/mingw/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/16.1.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\\Users\\L\\AppData\\Local\\Temp\\cceSxHyJ.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-liconv -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 --sysroot=C:/buildroot/x86_64-1610-win32-seh-ucrt-rt_v14-rev1/mingw64 -m i386pep -Bdynamic -o cmTC_61639.exe D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/crtbegin.o -LD:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0 -LD:/mingw/mingw64/bin/../lib/gcc -LD:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib -LD:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../lib -LD:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib -LD:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../.. -v --whole-archive CMakeFiles\\cmTC_61639.dir/objects.a --no-whole-archive --out-implib libcmTC_61639.dll.a --major-image-version 0 --minor-image-version 0 -lstdc++ -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 -ladvapi32 -lshell32 -luser32 -lkernel32 -liconv -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/crtend.o
         collect2 version 16.1.0
@@ -2991,6 +3113,18 @@ events:
         D:\\mingw\\mingw64\\bin\\ar.exe qc CMakeFiles\\cmTC_61639.dir/objects.a @CMakeFiles\\cmTC_61639.dir\\objects1.rsp
         D:\\mingw\\mingw64\\bin\\c++.exe  -v -Wl,-v -Wl,--whole-archive CMakeFiles\\cmTC_61639.dir/objects.a -Wl,--no-whole-archive -o cmTC_61639.exe -Wl,--out-implib,libcmTC_61639.dll.a -Wl,--major-image-version,0,--minor-image-version,0
         mingw32-make[1]: Leaving directory 'D:/C++/DesignPatterns/RepoForCpp/build/CMakeFiles/CMakeScratch/TryCompile-h7hwub'
+=======
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_3e415.exe' '-shared-libgcc' '-mtune=core2' '-march=nocona' '-dumpdir' 'cmTC_3e415.'
+         D:/mingw/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/16.1.0/collect2.exe -plugin D:/mingw/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/16.1.0/liblto_plugin.dll -plugin-opt=D:/mingw/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/16.1.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\\Users\\L\\AppData\\Local\\Temp\\ccXYrqja.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-liconv -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 --sysroot=C:/buildroot/x86_64-1610-win32-seh-ucrt-rt_v14-rev1/mingw64 -m i386pep -Bdynamic -o cmTC_3e415.exe D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/crtbegin.o -LD:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0 -LD:/mingw/mingw64/bin/../lib/gcc -LD:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib -LD:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../lib -LD:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib -LD:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../.. -v --whole-archive CMakeFiles\\cmTC_3e415.dir/objects.a --no-whole-archive --out-implib libcmTC_3e415.dll.a --major-image-version 0 --minor-image-version 0 -lstdc++ -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 -ladvapi32 -lshell32 -luser32 -lkernel32 -liconv -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/crtend.o
+        collect2 version 16.1.0
+        D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/bin/ld.exe -plugin D:/mingw/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/16.1.0/liblto_plugin.dll -plugin-opt=D:/mingw/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/16.1.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\\Users\\L\\AppData\\Local\\Temp\\ccXYrqja.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-liconv -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 --sysroot=C:/buildroot/x86_64-1610-win32-seh-ucrt-rt_v14-rev1/mingw64 -m i386pep -Bdynamic -o cmTC_3e415.exe D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/crtbegin.o -LD:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0 -LD:/mingw/mingw64/bin/../lib/gcc -LD:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib -LD:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../lib -LD:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib -LD:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../.. -v --whole-archive CMakeFiles\\cmTC_3e415.dir/objects.a --no-whole-archive --out-implib libcmTC_3e415.dll.a --major-image-version 0 --minor-image-version 0 -lstdc++ -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 -ladvapi32 -lshell32 -luser32 -lkernel32 -liconv -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/crtend.o
+        GNU ld (GNU Binutils) 2.46.0.20260210
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_3e415.exe' '-shared-libgcc' '-mtune=core2' '-march=nocona' '-dumpdir' 'cmTC_3e415.'
+        D:\\tools\\Cmake\\bin\\cmake.exe -E rm -f CMakeFiles\\cmTC_3e415.dir/objects.a
+        D:\\mingw\\mingw64\\bin\\ar.exe qc CMakeFiles\\cmTC_3e415.dir/objects.a @CMakeFiles\\cmTC_3e415.dir\\objects1.rsp
+        D:\\mingw\\mingw64\\bin\\c++.exe  -v -Wl,-v -Wl,--whole-archive CMakeFiles\\cmTC_3e415.dir/objects.a -Wl,--no-whole-archive -o cmTC_3e415.exe -Wl,--out-implib,libcmTC_3e415.dll.a -Wl,--major-image-version,0,--minor-image-version,0
+        mingw32-make[1]: Leaving directory 'D:/C++/DesignPatterns/RepoForCpp/build/CMakeFiles/CMakeScratch/TryCompile-zfhsku'
+>>>>>>> 794e1054c870442b8373aa8c59ce4db1388558b0
         
       exitCode: 0
   -
@@ -3029,6 +3163,7 @@ events:
       Parsed CXX implicit link information:
         link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
         linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)))("|,| |$)]
+<<<<<<< HEAD
         ignore line: [Change Dir: 'D:/C++/DesignPatterns/RepoForCpp/build/CMakeFiles/CMakeScratch/TryCompile-h7hwub']
         ignore line: []
         ignore line: [Run Build Command(s): D:/tools/Cmake/bin/cmake.exe -E env VERBOSE=1 D:/mingw/mingw64/bin/mingw32-make.exe -f Makefile cmTC_61639/fast]
@@ -3036,6 +3171,15 @@ events:
         ignore line: [mingw32-make[1]: Entering directory 'D:/C++/DesignPatterns/RepoForCpp/build/CMakeFiles/CMakeScratch/TryCompile-h7hwub']
         ignore line: [Building CXX object CMakeFiles/cmTC_61639.dir/CMakeCXXCompilerABI.cpp.obj]
         ignore line: [D:\\mingw\\mingw64\\bin\\c++.exe   -v -o CMakeFiles\\cmTC_61639.dir\\CMakeCXXCompilerABI.cpp.obj -c D:\\tools\\Cmake\\share\\cmake-4.2\\Modules\\CMakeCXXCompilerABI.cpp]
+=======
+        ignore line: [Change Dir: 'D:/C++/DesignPatterns/RepoForCpp/build/CMakeFiles/CMakeScratch/TryCompile-zfhsku']
+        ignore line: []
+        ignore line: [Run Build Command(s): D:/tools/Cmake/bin/cmake.exe -E env VERBOSE=1 D:/mingw/mingw64/bin/mingw32-make.exe -f Makefile cmTC_3e415/fast]
+        ignore line: [D:/mingw/mingw64/bin/mingw32-make.exe  -f CMakeFiles\\cmTC_3e415.dir\\build.make CMakeFiles/cmTC_3e415.dir/build]
+        ignore line: [mingw32-make[1]: Entering directory 'D:/C++/DesignPatterns/RepoForCpp/build/CMakeFiles/CMakeScratch/TryCompile-zfhsku']
+        ignore line: [Building CXX object CMakeFiles/cmTC_3e415.dir/CMakeCXXCompilerABI.cpp.obj]
+        ignore line: [D:\\mingw\\mingw64\\bin\\c++.exe   -v -o CMakeFiles\\cmTC_3e415.dir\\CMakeCXXCompilerABI.cpp.obj -c D:\\tools\\Cmake\\share\\cmake-4.2\\Modules\\CMakeCXXCompilerABI.cpp]
+>>>>>>> 794e1054c870442b8373aa8c59ce4db1388558b0
         ignore line: [Using built-in specs.]
         ignore line: [COLLECT_GCC=D:\\mingw\\mingw64\\bin\\c++.exe]
         ignore line: [Target: x86_64-w64-mingw32]
@@ -3043,8 +3187,13 @@ events:
         ignore line: [Thread model: win32]
         ignore line: [Supported LTO compression algorithms: zlib]
         ignore line: [gcc version 16.1.0 (x86_64-win32-seh-rev1  Built by MinGW-Builds project) ]
+<<<<<<< HEAD
         ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_61639.dir\\CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=core2' '-march=nocona' '-dumpdir' 'CMakeFiles\\cmTC_61639.dir\\']
         ignore line: [ D:/mingw/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/16.1.0/cc1plus.exe -quiet -v -iprefix D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/ -U_REENTRANT D:\\tools\\Cmake\\share\\cmake-4.2\\Modules\\CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles\\cmTC_61639.dir\\ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=core2 -march=nocona -version -o C:\\Users\\L\\AppData\\Local\\Temp\\ccczLmyE.s]
+=======
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_3e415.dir\\CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=core2' '-march=nocona' '-dumpdir' 'CMakeFiles\\cmTC_3e415.dir\\']
+        ignore line: [ D:/mingw/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/16.1.0/cc1plus.exe -quiet -v -iprefix D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/ -U_REENTRANT D:\\tools\\Cmake\\share\\cmake-4.2\\Modules\\CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles\\cmTC_3e415.dir\\ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=core2 -march=nocona -version -o C:\\Users\\L\\AppData\\Local\\Temp\\ccmCU9zf.s]
+>>>>>>> 794e1054c870442b8373aa8c59ce4db1388558b0
         ignore line: [GNU C++20 (x86_64-win32-seh-rev1  Built by MinGW-Builds project) version 16.1.0 (x86_64-w64-mingw32)]
         ignore line: [	compiled by GNU C version 16.1.0  GMP version 6.2.1  MPFR version 4.1.0  MPC version 1.2.1  isl version isl-0.27-GMP]
         ignore line: []
@@ -3067,8 +3216,13 @@ events:
         ignore line: [ D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/include]
         ignore line: [End of search list.]
         ignore line: [Compiler executable checksum: 67073c19ebe86f655c7dcf5527c85798]
+<<<<<<< HEAD
         ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_61639.dir\\CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=core2' '-march=nocona' '-dumpdir' 'CMakeFiles\\cmTC_61639.dir\\']
         ignore line: [ D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/bin/as.exe -v -o CMakeFiles\\cmTC_61639.dir\\CMakeCXXCompilerABI.cpp.obj C:\\Users\\L\\AppData\\Local\\Temp\\ccczLmyE.s]
+=======
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_3e415.dir\\CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=core2' '-march=nocona' '-dumpdir' 'CMakeFiles\\cmTC_3e415.dir\\']
+        ignore line: [ D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/bin/as.exe -v -o CMakeFiles\\cmTC_3e415.dir\\CMakeCXXCompilerABI.cpp.obj C:\\Users\\L\\AppData\\Local\\Temp\\ccmCU9zf.s]
+>>>>>>> 794e1054c870442b8373aa8c59ce4db1388558b0
         ignore line: [GNU assembler version 2.46.0 (x86_64-w64-mingw32) using BFD version (GNU Binutils) 2.46.0.20260210]
         ignore line: [COMPILER_PATH=D:/mingw/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/16.1.0/]
         ignore line: [D:/mingw/mingw64/bin/../libexec/gcc/]
@@ -3079,9 +3233,15 @@ events:
         ignore line: [D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../lib/]
         ignore line: [D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/]
         ignore line: [D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../]
+<<<<<<< HEAD
         ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_61639.dir\\CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=core2' '-march=nocona' '-dumpdir' 'CMakeFiles\\cmTC_61639.dir\\CMakeCXXCompilerABI.cpp.']
         ignore line: [Linking CXX executable cmTC_61639.exe]
         ignore line: [D:\\tools\\Cmake\\bin\\cmake.exe -E cmake_link_script CMakeFiles\\cmTC_61639.dir\\link.txt --verbose=1]
+=======
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_3e415.dir\\CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=core2' '-march=nocona' '-dumpdir' 'CMakeFiles\\cmTC_3e415.dir\\CMakeCXXCompilerABI.cpp.']
+        ignore line: [Linking CXX executable cmTC_3e415.exe]
+        ignore line: [D:\\tools\\Cmake\\bin\\cmake.exe -E cmake_link_script CMakeFiles\\cmTC_3e415.dir\\link.txt --verbose=1]
+>>>>>>> 794e1054c870442b8373aa8c59ce4db1388558b0
         ignore line: [Using built-in specs.]
         ignore line: [COLLECT_GCC=D:\\mingw\\mingw64\\bin\\c++.exe]
         ignore line: [COLLECT_LTO_WRAPPER=D:/mingw/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/16.1.0/lto-wrapper.exe]
@@ -3099,13 +3259,22 @@ events:
         ignore line: [D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../lib/]
         ignore line: [D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/]
         ignore line: [D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../]
+<<<<<<< HEAD
         ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_61639.exe' '-shared-libgcc' '-mtune=core2' '-march=nocona' '-dumpdir' 'cmTC_61639.']
         link line: [ D:/mingw/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/16.1.0/collect2.exe -plugin D:/mingw/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/16.1.0/liblto_plugin.dll -plugin-opt=D:/mingw/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/16.1.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\\Users\\L\\AppData\\Local\\Temp\\cceSxHyJ.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-liconv -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 --sysroot=C:/buildroot/x86_64-1610-win32-seh-ucrt-rt_v14-rev1/mingw64 -m i386pep -Bdynamic -o cmTC_61639.exe D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/crtbegin.o -LD:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0 -LD:/mingw/mingw64/bin/../lib/gcc -LD:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib -LD:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../lib -LD:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib -LD:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../.. -v --whole-archive CMakeFiles\\cmTC_61639.dir/objects.a --no-whole-archive --out-implib libcmTC_61639.dll.a --major-image-version 0 --minor-image-version 0 -lstdc++ -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 -ladvapi32 -lshell32 -luser32 -lkernel32 -liconv -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/crtend.o]
+=======
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_3e415.exe' '-shared-libgcc' '-mtune=core2' '-march=nocona' '-dumpdir' 'cmTC_3e415.']
+        link line: [ D:/mingw/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/16.1.0/collect2.exe -plugin D:/mingw/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/16.1.0/liblto_plugin.dll -plugin-opt=D:/mingw/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/16.1.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\\Users\\L\\AppData\\Local\\Temp\\ccXYrqja.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-liconv -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 --sysroot=C:/buildroot/x86_64-1610-win32-seh-ucrt-rt_v14-rev1/mingw64 -m i386pep -Bdynamic -o cmTC_3e415.exe D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/crtbegin.o -LD:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0 -LD:/mingw/mingw64/bin/../lib/gcc -LD:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib -LD:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../lib -LD:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib -LD:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../.. -v --whole-archive CMakeFiles\\cmTC_3e415.dir/objects.a --no-whole-archive --out-implib libcmTC_3e415.dll.a --major-image-version 0 --minor-image-version 0 -lstdc++ -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 -ladvapi32 -lshell32 -luser32 -lkernel32 -liconv -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/crtend.o]
+>>>>>>> 794e1054c870442b8373aa8c59ce4db1388558b0
           arg [D:/mingw/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/16.1.0/collect2.exe] ==> ignore
           arg [-plugin] ==> ignore
           arg [D:/mingw/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/16.1.0/liblto_plugin.dll] ==> ignore
           arg [-plugin-opt=D:/mingw/mingw64/bin/../libexec/gcc/x86_64-w64-mingw32/16.1.0/lto-wrapper.exe] ==> ignore
+<<<<<<< HEAD
           arg [-plugin-opt=-fresolution=C:\\Users\\L\\AppData\\Local\\Temp\\cceSxHyJ.res] ==> ignore
+=======
+          arg [-plugin-opt=-fresolution=C:\\Users\\L\\AppData\\Local\\Temp\\ccXYrqja.res] ==> ignore
+>>>>>>> 794e1054c870442b8373aa8c59ce4db1388558b0
           arg [-plugin-opt=-pass-through=-lmingw32] ==> ignore
           arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
           arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
@@ -3128,7 +3297,11 @@ events:
           arg [i386pep] ==> ignore
           arg [-Bdynamic] ==> search dynamic
           arg [-o] ==> ignore
+<<<<<<< HEAD
           arg [cmTC_61639.exe] ==> ignore
+=======
+          arg [cmTC_3e415.exe] ==> ignore
+>>>>>>> 794e1054c870442b8373aa8c59ce4db1388558b0
           arg [D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o] ==> obj [D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o]
           arg [D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/crtbegin.o] ==> obj [D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/crtbegin.o]
           arg [-LD:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0] ==> dir [D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0]
@@ -3139,10 +3312,17 @@ events:
           arg [-LD:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../..] ==> dir [D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../..]
           arg [-v] ==> ignore
           arg [--whole-archive] ==> ignore
+<<<<<<< HEAD
           arg [CMakeFiles\\cmTC_61639.dir/objects.a] ==> ignore
           arg [--no-whole-archive] ==> ignore
           arg [--out-implib] ==> ignore
           arg [libcmTC_61639.dll.a] ==> ignore
+=======
+          arg [CMakeFiles\\cmTC_3e415.dir/objects.a] ==> ignore
+          arg [--no-whole-archive] ==> ignore
+          arg [--out-implib] ==> ignore
+          arg [libcmTC_3e415.dll.a] ==> ignore
+>>>>>>> 794e1054c870442b8373aa8c59ce4db1388558b0
           arg [--major-image-version] ==> ignore
           arg [0] ==> ignore
           arg [--minor-image-version] ==> ignore
